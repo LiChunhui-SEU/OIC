@@ -1,4 +1,9 @@
-<h1 align="center">OIC · Open Instrument Control</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/oic-dark.svg">
+    <img src="assets/brand/oic.svg" width="760" alt="OIC · Open Instrument Control">
+  </picture>
+</h1>
 
 <p align="center">
   <strong>从 SCPI 指令到自主测量</strong><br>
