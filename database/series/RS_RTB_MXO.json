@@ -1,0 +1,51 @@
+{
+  "category": "scope",
+  "brand": "R&S",
+  "series": "RTB2000 / RTM3000 / MXO 4",
+  "models": [
+    "RTB2002",
+    "RTB2004",
+    "RTM3002",
+    "RTM3004",
+    "RTA4004",
+    "MXO44",
+    "MXO54"
+  ],
+  "manual": {
+    "url": "https://www.rohde-schwarz.com/manual/rtb2000/",
+    "edition": "R&S RTB2000 / RTM3000 / MXO SCPI Reference",
+    "modelsUrl": "https://www.rohde-schwarz.com/manual/mxo4/"
+  },
+  "note": "适用于 R&S 数字示波器通道 1。读取波形数据前请先用 :STOP 或 :SING 稳定采集，再查 :CHAN1:DATA:HEAD? 与 :CHAN1:DATA?。",
+  "operations": [
+    {"id": "idn", "title": "设备识别", "scpi": "*IDN?", "unit": "厂商/型号/序列号/固件", "locator": "Common", "group": "系统", "access": "r"},
+    {"id": "opc", "title": "操作完成同步", "scpi": "*OPC?", "unit": "1 完成", "locator": "Common", "group": "系统", "access": "r"},
+    {"id": "err", "title": "错误队列", "scpi": ":SYST:ERR?", "unit": "错误码与描述", "locator": "SYSTem", "group": "系统", "access": "r"},
+    {"id": "run", "title": "开始连续采集", "scpi": ":RUN", "unit": "启动采集", "locator": "ACQuire", "group": "采集", "access": "w"},
+    {"id": "stop", "title": "停止采集", "scpi": ":STOP", "unit": "停止采集", "locator": "ACQuire", "group": "采集", "access": "w"},
+    {"id": "single", "title": "单次触发采集", "scpi": ":SING", "unit": "配合 *OPC? 等待", "locator": "ACQuire", "group": "采集", "access": "w"},
+    {"id": "scale", "title": "水平时基", "scpi": ":TIM:SCAL", "unit": "s/div", "locator": "TIMebase", "group": "时基", "access": "rw"},
+    {"id": "position", "title": "水平触发位置", "scpi": ":TIM:POS", "unit": "s", "locator": "TIMebase", "group": "时基", "access": "rw"},
+    {"id": "sampleRate", "title": "采样率", "scpi": ":ACQ:SRAT?", "unit": "Sa/s", "locator": "ACQuire", "group": "采集", "access": "r"},
+    {"id": "points", "title": "记录长度", "scpi": ":ACQ:POIN:VAL", "unit": "点", "locator": "ACQuire", "group": "采集", "access": "rw"},
+    {"id": "acqType", "title": "采集模式", "scpi": ":CHAN1:TYPE", "unit": "HRES / PDET / AVER / NORM", "locator": "ACQuire", "group": "采集", "access": "rw"},
+    {"id": "display", "title": "CH1 显示开关", "scpi": ":CHAN1:STAT", "unit": "ON / OFF", "locator": "CHANnel", "group": "通道", "access": "rw"},
+    {"id": "vdiv", "title": "CH1 垂直刻度", "scpi": ":CHAN1:SCAL", "unit": "V/div", "locator": "CHANnel", "group": "通道", "access": "rw"},
+    {"id": "offset", "title": "CH1 垂直偏置", "scpi": ":CHAN1:OFFS", "unit": "V", "locator": "CHANnel", "group": "通道", "access": "rw"},
+    {"id": "coupling", "title": "CH1 耦合方式", "scpi": ":CHAN1:COUP", "unit": "DCL / DC / AC / GND", "locator": "CHANnel", "group": "通道", "access": "rw"},
+    {"id": "bwLimit", "title": "CH1 带宽限制", "scpi": ":CHAN1:BAND", "unit": "FULL / B20", "locator": "CHANnel", "group": "通道", "access": "rw"},
+    {"id": "probe", "title": "CH1 探头衰减比", "scpi": ":PROB1:SET:ATT:MAN", "unit": "倍率", "locator": "PROBe", "group": "通道", "access": "rw"},
+    {"id": "trigMode", "title": "触发模式", "scpi": ":TRIG:A:MODE", "unit": "AUTO / NORM", "locator": "TRIGger", "group": "触发", "access": "rw"},
+    {"id": "trigType", "title": "触发类型", "scpi": ":TRIG:A:TYPE", "unit": "EDGE / WIDT / RUNT / TV", "locator": "TRIGger", "group": "触发", "access": "rw"},
+    {"id": "trigSrc", "title": "触发源", "scpi": ":TRIG:A:SOUR", "unit": "CH1 / CH2 / EXT", "locator": "TRIGger", "group": "触发", "access": "rw"},
+    {"id": "trigSlope", "title": "边沿触发斜率", "scpi": ":TRIG:A:EDGE:SLOP", "unit": "POS / NEG / EITH", "locator": "TRIGger", "group": "触发", "access": "rw"},
+    {"id": "trigLevel", "title": "CH1 触发电平", "scpi": ":TRIG:A:LEV1:VAL", "unit": "V", "locator": "TRIGger", "group": "触发", "access": "rw"},
+    {"id": "dataForm", "title": "波形传输格式", "scpi": ":FORM:DATA", "unit": "ASC / REAL,32 / UINT,8", "locator": "FORMat", "group": "波形", "access": "rw"},
+    {"id": "wavHead", "title": "CH1 波形头信息", "scpi": ":CHAN1:DATA:HEAD?", "unit": "Xstart,Xstop,点数,每点采样", "locator": "CHANnel:DATA", "group": "波形", "access": "r"},
+    {"id": "wavData", "title": "读取 CH1 波形数据", "scpi": ":CHAN1:DATA?", "unit": "电压采样数组", "locator": "CHANnel:DATA", "group": "波形", "access": "r", "array": true},
+    {"id": "measEn", "title": "测量 1 开关", "scpi": ":MEAS1:ENAB", "unit": "ON / OFF", "locator": "MEASurement", "group": "测量", "access": "rw"},
+    {"id": "measType", "title": "测量 1 类型", "scpi": ":MEAS1:MAIN", "unit": "FREQ / PER / PEAK / RMS / RISE", "locator": "MEASurement", "group": "测量", "access": "rw"},
+    {"id": "measRes", "title": "读取测量 1 结果", "scpi": ":MEAS1:RES:ACT?", "unit": "当前测量单位", "locator": "MEASurement", "group": "测量", "access": "r"}
+  ],
+  "evidence": {"manual": true, "replay": false, "hardware": false, "firmware": null}
+}

@@ -1,0 +1,270 @@
+{
+  "category": "generator",
+  "brand": "Keysight",
+  "series": "EXG / MXG",
+  "models": [
+    "N5171B",
+    "N5172B",
+    "N5173B",
+    "N5181B",
+    "N5182B",
+    "N5183B"
+  ],
+  "manual": {
+    "url": "https://www.keysight.com/us/en/assets/9018-03690/programming-guides/9018-03690.pdf",
+    "edition": "N5180-90057 · 2016",
+    "reference": "https://anlage.umd.edu/N5173B%20SCPI%20Command%20Reference%20N5180-90057.pdf"
+  },
+  "note": "只查询当前设置。CW 频率与扫频模式的瞬时频率不同，功率单位以仪表为准。",
+  "operations": [
+    {
+      "id": "cw",
+      "title": "载波频率",
+      "scpi": ":SOUR:FREQ:CW?",
+      "unit": "Hz",
+      "page": 74,
+      "group": "射频",
+      "access": "r"
+    },
+    {
+      "id": "level",
+      "title": "输出功率设定",
+      "scpi": ":SOUR:POW:LEV?",
+      "unit": "功率",
+      "page": 113,
+      "group": "射频",
+      "access": "r"
+    },
+    {
+      "id": "rf",
+      "title": "射频输出状态",
+      "scpi": ":OUTP:STAT?",
+      "unit": "开关",
+      "page": 187,
+      "group": "射频",
+      "access": "r"
+    },
+    {
+      "id": "frequencyMode",
+      "title": "频率模式",
+      "scpi": ":SOUR:FREQ:MODE?",
+      "unit": "模式",
+      "page": 75,
+      "group": "扫频",
+      "access": "r"
+    },
+    {
+      "id": "powerMode",
+      "title": "功率模式",
+      "scpi": ":SOUR:POW:MODE?",
+      "unit": "模式",
+      "page": 114,
+      "group": "扫频",
+      "access": "r"
+    },
+    {
+      "id": "start",
+      "title": "扫频起点",
+      "scpi": ":SOUR:FREQ:STAR?",
+      "unit": "Hz",
+      "page": 78,
+      "group": "扫频",
+      "access": "r"
+    },
+    {
+      "id": "stop",
+      "title": "扫频终点",
+      "scpi": ":SOUR:FREQ:STOP?",
+      "unit": "Hz",
+      "page": 78,
+      "group": "扫频",
+      "access": "r"
+    },
+    {
+      "id": "idn",
+      "title": "设备识别",
+      "scpi": "*IDN?",
+      "unit": "厂商/型号/序列号/固件",
+      "locator": "Common",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "opc",
+      "title": "操作完成同步",
+      "scpi": "*OPC?",
+      "unit": "1 完成",
+      "locator": "Common",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "err",
+      "title": "错误队列",
+      "scpi": ":SYST:ERR?",
+      "unit": "错误码与描述",
+      "locator": "SYSTem",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "rst",
+      "title": "系统复位",
+      "scpi": "*RST",
+      "unit": "恢复默认状态",
+      "locator": "Common",
+      "group": "系统",
+      "access": "w"
+    },
+    {
+      "id": "phase",
+      "title": "载波相位偏移",
+      "scpi": ":SOUR:PHAS",
+      "unit": "rad",
+      "locator": "PHASe",
+      "group": "射频",
+      "access": "rw"
+    },
+    {
+      "id": "alc",
+      "title": "自动电平控制 ALC",
+      "scpi": ":SOUR:POW:ALC:STAT",
+      "unit": "ON / OFF",
+      "locator": "POWer:ALC",
+      "group": "功率",
+      "access": "rw"
+    },
+    {
+      "id": "attAuto",
+      "title": "自动衰减器",
+      "scpi": ":SOUR:POW:ATT:AUTO",
+      "unit": "ON / OFF",
+      "locator": "POWer:ATT",
+      "group": "功率",
+      "access": "rw"
+    },
+    {
+      "id": "mod",
+      "title": "总调制开关",
+      "scpi": ":OUTP:MOD:STAT",
+      "unit": "ON / OFF",
+      "locator": "OUTPut:MOD",
+      "group": "调制",
+      "access": "rw"
+    },
+    {
+      "id": "amState",
+      "title": "AM 调幅开关",
+      "scpi": ":SOUR:AM:STAT",
+      "unit": "ON / OFF",
+      "locator": "AM",
+      "group": "调制",
+      "access": "rw"
+    },
+    {
+      "id": "amDepth",
+      "title": "AM 调制深度",
+      "scpi": ":SOUR:AM:DEPT",
+      "unit": "%",
+      "locator": "AM",
+      "group": "调制",
+      "access": "rw"
+    },
+    {
+      "id": "fmState",
+      "title": "FM 调频开关",
+      "scpi": ":SOUR:FM:STAT",
+      "unit": "ON / OFF",
+      "locator": "FM",
+      "group": "调制",
+      "access": "rw"
+    },
+    {
+      "id": "fmDev",
+      "title": "FM 最大频偏",
+      "scpi": ":SOUR:FM:DEV",
+      "unit": "Hz",
+      "locator": "FM",
+      "group": "调制",
+      "access": "rw"
+    },
+    {
+      "id": "pmState",
+      "title": "PM 调相开关",
+      "scpi": ":SOUR:PM:STAT",
+      "unit": "ON / OFF",
+      "locator": "PM",
+      "group": "调制",
+      "access": "rw"
+    },
+    {
+      "id": "pulmState",
+      "title": "脉冲调制开关",
+      "scpi": ":SOUR:PULM:STAT",
+      "unit": "ON / OFF",
+      "locator": "PULM",
+      "group": "脉冲",
+      "access": "rw"
+    },
+    {
+      "id": "pulmPer",
+      "title": "脉冲周期",
+      "scpi": ":SOUR:PULM:INT:PER",
+      "unit": "s",
+      "locator": "PULM",
+      "group": "脉冲",
+      "access": "rw"
+    },
+    {
+      "id": "pulmWid",
+      "title": "脉冲宽度",
+      "scpi": ":SOUR:PULM:INT:PWID",
+      "unit": "s",
+      "locator": "PULM",
+      "group": "脉冲",
+      "access": "rw"
+    },
+    {
+      "id": "arbState",
+      "title": "ARB 矢量波形开关",
+      "scpi": ":SOUR:RAD:ARB:STAT",
+      "unit": "ON / OFF（矢量机型）",
+      "locator": "RADio:ARB",
+      "group": "调制",
+      "access": "rw"
+    },
+    {
+      "id": "swePoints",
+      "title": "步进扫频点数",
+      "scpi": ":SOUR:SWE:POIN",
+      "unit": "点",
+      "locator": "SWEep",
+      "group": "扫频",
+      "access": "rw"
+    },
+    {
+      "id": "dwell",
+      "title": "扫频驻留时间",
+      "scpi": ":SOUR:SWE:DWEL",
+      "unit": "s",
+      "locator": "SWEep",
+      "group": "扫频",
+      "access": "rw"
+    },
+    {
+      "id": "rosc",
+      "title": "10 MHz 参考钟源",
+      "scpi": ":SOUR:ROSC:SOUR?",
+      "unit": "INT / EXT",
+      "locator": "ROSCillator",
+      "group": "参考",
+      "access": "r"
+    }
+  ],
+  "evidence": {
+    "manual": true,
+    "replay": false,
+    "hardware": false,
+    "firmware": null
+  }
+}

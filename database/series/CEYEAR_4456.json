@@ -1,0 +1,47 @@
+{
+  "category": "scope",
+  "brand": "Ceyear",
+  "series": "4456 系列",
+  "models": [
+    "4456",
+    "4456A",
+    "4456B",
+    "4456C",
+    "4456D"
+  ],
+  "manual": {
+    "url": "https://www.ceyear.com/",
+    "edition": "中电科思仪 4456 系列数字示波器编程手册"
+  },
+  "note": "适用于中电科思仪 4456 系列数字示波器通道 1。抓取波形前请先设 :WAV:SOUR CHAN1 与 :WAV:FORM，再读取 :WAV:PRE? 与 :WAV:DATA?。",
+  "operations": [
+    {"id": "idn", "title": "设备识别", "scpi": "*IDN?", "unit": "厂商/型号/序列号/固件", "locator": "通用命令", "group": "系统", "access": "r"},
+    {"id": "opc", "title": "操作完成同步", "scpi": "*OPC?", "unit": "1 完成", "locator": "通用命令", "group": "系统", "access": "r"},
+    {"id": "err", "title": "错误队列", "scpi": ":SYST:ERR?", "unit": "错误码与描述", "locator": "SYSTem", "group": "系统", "access": "r"},
+    {"id": "run", "title": "开始采集", "scpi": ":RUN", "unit": "连续运行", "locator": "ROOT", "group": "采集", "access": "w"},
+    {"id": "stop", "title": "停止采集", "scpi": ":STOP", "unit": "冻结波形", "locator": "ROOT", "group": "采集", "access": "w"},
+    {"id": "single", "title": "单次触发", "scpi": ":SING", "unit": "单次采集", "locator": "ROOT", "group": "采集", "access": "w"},
+    {"id": "scale", "title": "水平时基", "scpi": ":TIM:SCAL", "unit": "s/div", "locator": "TIMebase", "group": "时基", "access": "rw"},
+    {"id": "position", "title": "水平偏移", "scpi": ":TIM:POS", "unit": "s", "locator": "TIMebase", "group": "时基", "access": "rw"},
+    {"id": "sampleRate", "title": "采样率", "scpi": ":ACQ:SRAT?", "unit": "Sa/s", "locator": "ACQuire", "group": "采集", "access": "r"},
+    {"id": "acqType", "title": "采集模式", "scpi": ":ACQ:TYPE", "unit": "NORM / AVER / PEAK / HRES", "locator": "ACQuire", "group": "采集", "access": "rw"},
+    {"id": "display", "title": "CH1 显示开关", "scpi": ":CHAN1:DISP", "unit": "ON / OFF", "locator": "CHANnel", "group": "通道", "access": "rw"},
+    {"id": "vdiv", "title": "CH1 垂直刻度", "scpi": ":CHAN1:SCAL", "unit": "V/div", "locator": "CHANnel", "group": "通道", "access": "rw"},
+    {"id": "offset", "title": "CH1 垂直偏置", "scpi": ":CHAN1:OFFS", "unit": "V", "locator": "CHANnel", "group": "通道", "access": "rw"},
+    {"id": "coupling", "title": "CH1 耦合方式", "scpi": ":CHAN1:COUP", "unit": "DC / AC / GND", "locator": "CHANnel", "group": "通道", "access": "rw"},
+    {"id": "bwLimit", "title": "CH1 带宽限制", "scpi": ":CHAN1:BWL", "unit": "ON / OFF", "locator": "CHANnel", "group": "通道", "access": "rw"},
+    {"id": "probe", "title": "CH1 探头衰减比", "scpi": ":CHAN1:PROB", "unit": "倍率", "locator": "CHANnel", "group": "通道", "access": "rw"},
+    {"id": "trigSrc", "title": "边沿触发源", "scpi": ":TRIG:EDGE:SOUR", "unit": "CHAN1 / CHAN2 / EXT", "locator": "TRIGger", "group": "触发", "access": "rw"},
+    {"id": "trigSlope", "title": "边沿触发斜率", "scpi": ":TRIG:EDGE:SLOP", "unit": "POS / NEG", "locator": "TRIGger", "group": "触发", "access": "rw"},
+    {"id": "trigLevel", "title": "边沿触发电平", "scpi": ":TRIG:EDGE:LEV", "unit": "V", "locator": "TRIGger", "group": "触发", "access": "rw"},
+    {"id": "wavSource", "title": "波形数据源", "scpi": ":WAV:SOUR", "unit": "CHAN1 / CHAN2 / MATH", "locator": "WAVeform", "group": "波形", "access": "rw"},
+    {"id": "wavForm", "title": "波形数据格式", "scpi": ":WAV:FORM", "unit": "ASC / BYTE / WORD", "locator": "WAVeform", "group": "波形", "access": "rw"},
+    {"id": "wavPoints", "title": "波形点数", "scpi": ":WAV:POIN", "unit": "点", "locator": "WAVeform", "group": "波形", "access": "rw"},
+    {"id": "preamble", "title": "波形缩放描述", "scpi": ":WAV:PRE?", "unit": "缩放参数", "locator": "WAVeform", "group": "波形", "access": "r"},
+    {"id": "wavData", "title": "读取波形采样数据", "scpi": ":WAV:DATA?", "unit": "波形数组", "locator": "WAVeform", "group": "波形", "access": "r", "array": true},
+    {"id": "frequency", "title": "CH1 频率测量", "scpi": ":MEAS:FREQ? CHAN1", "unit": "Hz", "locator": "MEASure", "group": "测量", "access": "r"},
+    {"id": "vpp", "title": "CH1 峰峰值测量", "scpi": ":MEAS:VPP? CHAN1", "unit": "V", "locator": "MEASure", "group": "测量", "access": "r"},
+    {"id": "vrms", "title": "CH1 有效值测量", "scpi": ":MEAS:VRMS? CHAN1", "unit": "V", "locator": "MEASure", "group": "测量", "access": "r"}
+  ],
+  "evidence": {"manual": true, "replay": false, "hardware": false, "firmware": null}
+}

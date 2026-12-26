@@ -1,0 +1,250 @@
+{
+  "category": "generator",
+  "brand": "SIGLENT",
+  "series": "SSG3000X",
+  "models": [
+    "SSG3021X",
+    "SSG3032X",
+    "SSG3021X-IQ",
+    "SSG3032X-IQ"
+  ],
+  "manual": {
+    "url": "https://siglentna.com/wp-content/uploads/dlm_uploads/2024/10/SSG3000X_ProgrammingGuide_EN01C.pdf",
+    "edition": "EN01C",
+    "modelsUrl": "https://www.int.siglent.com/products-overview/ssg3000x/"
+  },
+  "note": "仅查询，调制功能取决于当前模式和选件。",
+  "operations": [
+    {
+      "id": "cw",
+      "title": "载波频率",
+      "scpi": ":FREQ?",
+      "unit": "Hz",
+      "page": 34,
+      "group": "射频",
+      "access": "r"
+    },
+    {
+      "id": "level",
+      "title": "输出功率设定",
+      "scpi": ":POW:LEV?",
+      "unit": "dBm",
+      "page": 36,
+      "group": "射频",
+      "access": "r"
+    },
+    {
+      "id": "rf",
+      "title": "射频输出状态",
+      "scpi": ":OUTP?",
+      "unit": "开关",
+      "page": 32,
+      "group": "射频",
+      "access": "r"
+    },
+    {
+      "id": "offset",
+      "title": "功率偏置",
+      "scpi": ":POW:OFFS?",
+      "unit": "dB",
+      "page": 36,
+      "group": "射频",
+      "access": "r"
+    },
+    {
+      "id": "alc",
+      "title": "自动电平控制",
+      "scpi": ":POW:ALC?",
+      "unit": "开关",
+      "page": 37,
+      "group": "射频",
+      "access": "r"
+    },
+    {
+      "id": "mod",
+      "title": "调制总开关",
+      "scpi": ":OUTP:MOD?",
+      "unit": "开关",
+      "page": 32,
+      "group": "调制",
+      "access": "r"
+    },
+    {
+      "id": "am",
+      "title": "调幅开关",
+      "scpi": ":AM:STAT?",
+      "unit": "开关",
+      "page": 53,
+      "group": "调制",
+      "access": "r"
+    },
+    {
+      "id": "fm",
+      "title": "调频开关",
+      "scpi": ":FM:STAT?",
+      "unit": "开关",
+      "page": 55,
+      "group": "调制",
+      "access": "r"
+    },
+    {
+      "id": "deviation",
+      "title": "调频频偏",
+      "scpi": ":FM:DEV?",
+      "unit": "Hz",
+      "page": 57,
+      "group": "调制",
+      "access": "r"
+    },
+    {
+      "id": "idn",
+      "title": "设备识别",
+      "scpi": "*IDN?",
+      "unit": "厂商/型号/序列号/固件",
+      "locator": "Common",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "opc",
+      "title": "操作完成同步",
+      "scpi": "*OPC?",
+      "unit": "1 完成",
+      "locator": "Common",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "err",
+      "title": "错误队列",
+      "scpi": ":SYST:ERR?",
+      "unit": "错误码与描述",
+      "locator": "SYSTem",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "rst",
+      "title": "系统复位",
+      "scpi": "*RST",
+      "unit": "恢复默认状态",
+      "locator": "Common",
+      "group": "系统",
+      "access": "w"
+    },
+    {
+      "id": "phase",
+      "title": "载波相位偏移",
+      "scpi": ":PHAS",
+      "unit": "deg",
+      "locator": "PHASe",
+      "group": "射频",
+      "access": "rw"
+    },
+    {
+      "id": "amDepth",
+      "title": "AM 调制深度",
+      "scpi": ":AM:DEPT",
+      "unit": "%",
+      "locator": "AM",
+      "group": "调制",
+      "access": "rw"
+    },
+    {
+      "id": "pmState",
+      "title": "PM 调相开关",
+      "scpi": ":PM:STAT",
+      "unit": "ON / OFF",
+      "locator": "PM",
+      "group": "调制",
+      "access": "rw"
+    },
+    {
+      "id": "pulmState",
+      "title": "脉冲调制开关",
+      "scpi": ":PULM:STAT",
+      "unit": "ON / OFF",
+      "locator": "PULM",
+      "group": "脉冲",
+      "access": "rw"
+    },
+    {
+      "id": "pulmPer",
+      "title": "脉冲周期",
+      "scpi": ":PULM:PER",
+      "unit": "s",
+      "locator": "PULM",
+      "group": "脉冲",
+      "access": "rw"
+    },
+    {
+      "id": "pulmWid",
+      "title": "脉冲宽度",
+      "scpi": ":PULM:WIDT",
+      "unit": "s",
+      "locator": "PULM",
+      "group": "脉冲",
+      "access": "rw"
+    },
+    {
+      "id": "iqState",
+      "title": "I/Q 矢量调制开关",
+      "scpi": ":IQ:STAT",
+      "unit": "ON / OFF（IQ 型号）",
+      "locator": "IQ",
+      "group": "调制",
+      "access": "rw"
+    },
+    {
+      "id": "sweStat",
+      "title": "扫频状态",
+      "scpi": ":SWE:STAT",
+      "unit": "ON / OFF",
+      "locator": "SWEep",
+      "group": "扫频",
+      "access": "rw"
+    },
+    {
+      "id": "start",
+      "title": "扫频起始频率",
+      "scpi": ":FREQ:STAR",
+      "unit": "Hz",
+      "locator": "SWEep",
+      "group": "扫频",
+      "access": "rw"
+    },
+    {
+      "id": "stop",
+      "title": "扫频终止频率",
+      "scpi": ":FREQ:STOP",
+      "unit": "Hz",
+      "locator": "SWEep",
+      "group": "扫频",
+      "access": "rw"
+    },
+    {
+      "id": "swePoints",
+      "title": "扫频点数",
+      "scpi": ":SWE:STEP:POIN",
+      "unit": "点",
+      "locator": "SWEep",
+      "group": "扫频",
+      "access": "rw"
+    },
+    {
+      "id": "rosc",
+      "title": "10 MHz 参考时钟源",
+      "scpi": ":ROSC:SOUR",
+      "unit": "INT / EXT",
+      "locator": "ROSCillator",
+      "group": "参考",
+      "access": "rw"
+    }
+  ],
+  "evidence": {
+    "manual": true,
+    "replay": false,
+    "hardware": false,
+    "firmware": null
+  }
+}

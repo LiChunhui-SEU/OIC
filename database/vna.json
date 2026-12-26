@@ -1,0 +1,757 @@
+{
+  "version": "0.2.0",
+  "scope": "VNA · CH1",
+  "status": "manual_only",
+  "models": [
+    "E5071C",
+    "ZNB8",
+    "SNA5012A"
+  ],
+  "operations": [
+    {
+      "id": "idn",
+      "title": "设备识别",
+      "group": "设备",
+      "unit": "厂商、型号、序列号和固件",
+      "access": "r",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": "*IDN?",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/home.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": "*IDN?",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "ZNB 手册"
+        },
+        "SNA5012A": {
+          "scpi": "*IDN?",
+          "reference": "https://siglentna.com/download/22427/#page=34",
+          "locator": "EN05A · PDF 34"
+        }
+      }
+    },
+    {
+      "id": "start",
+      "title": "起始频率",
+      "group": "扫频",
+      "unit": "Hz",
+      "access": "rw",
+      "panel": true,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SENS1:FREQ:STAR",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/setting_up_analyzer/configuring_measurement_conditions.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":SENS1:FREQ:STAR",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.1378"
+        },
+        "SNA5012A": {
+          "scpi": ":SENS1:FREQ:STAR",
+          "reference": "https://siglentna.com/download/22427/#page=179",
+          "locator": "EN05A · PDF 179"
+        }
+      }
+    },
+    {
+      "id": "stop",
+      "title": "终止频率",
+      "group": "扫频",
+      "unit": "Hz",
+      "access": "rw",
+      "panel": true,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SENS1:FREQ:STOP",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/setting_up_analyzer/configuring_measurement_conditions.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":SENS1:FREQ:STOP",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.1378"
+        },
+        "SNA5012A": {
+          "scpi": ":SENS1:FREQ:STOP",
+          "reference": "https://siglentna.com/download/22427/#page=179",
+          "locator": "EN05A · PDF 179"
+        }
+      }
+    },
+    {
+      "id": "points",
+      "title": "扫频点数",
+      "group": "扫频",
+      "unit": "点",
+      "access": "rw",
+      "panel": true,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SENS1:SWE:POIN",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/setting_up_analyzer/configuring_measurement_conditions.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":SENS1:SWE:POIN",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.1438"
+        },
+        "SNA5012A": {
+          "scpi": ":SENS1:SWE:POIN",
+          "reference": "https://siglentna.com/download/22427/#page=357",
+          "locator": "EN05A · PDF 357"
+        }
+      }
+    },
+    {
+      "id": "ifbw",
+      "title": "中频带宽",
+      "group": "扫频",
+      "unit": "Hz",
+      "access": "rw",
+      "panel": true,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SENS1:BAND",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/setting_up_analyzer/configuring_measurement_conditions.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":SENS1:BAND",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.1278"
+        },
+        "SNA5012A": {
+          "scpi": ":SENS1:BAND",
+          "reference": "https://siglentna.com/download/22427/#page=41",
+          "locator": "EN05A · PDF 41"
+        }
+      }
+    },
+    {
+      "id": "power",
+      "title": "源功率",
+      "group": "扫频",
+      "unit": "dBm",
+      "access": "rw",
+      "panel": true,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SOUR1:POW",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/setting_up_analyzer/configuring_measurement_conditions.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":SOUR1:POW1",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.1486"
+        },
+        "SNA5012A": {
+          "scpi": ":SOUR1:POW",
+          "reference": "https://siglentna.com/download/22427/#page=285",
+          "locator": "EN05A · PDF 285"
+        }
+      }
+    },
+    {
+      "id": "kind",
+      "title": "扫描类型",
+      "group": "状态",
+      "unit": "仅支持线性频率扫描",
+      "access": "r",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SENS1:SWE:TYPE?",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/setting_up_analyzer/configuring_measurement_conditions.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":SENS1:SWE:TYPE?",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.1441"
+        },
+        "SNA5012A": {
+          "scpi": ":SENS1:SWE:TYPE?",
+          "reference": "https://siglentna.com/download/22427/#page=357",
+          "locator": "EN05A · PDF 357"
+        }
+      }
+    },
+    {
+      "id": "hold",
+      "title": "连续扫描",
+      "group": "触发",
+      "unit": "0 保持 / 1 连续",
+      "access": "rw",
+      "panel": true,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":INIT1:CONT",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/command_reference/init/scpi_initiate_ch_immediate.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":INIT1:CONT",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.1221"
+        },
+        "SNA5012A": {
+          "scpi": ":INIT1:CONT",
+          "reference": "https://siglentna.com/download/22427/#page=422",
+          "locator": "EN05A · PDF 422"
+        }
+      }
+    },
+    {
+      "id": "single",
+      "title": "单次启动",
+      "group": "触发",
+      "unit": "启动后等待仪表现有触发源",
+      "access": "w",
+      "panel": true,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":INIT1:IMM",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/command_reference/init/scpi_initiate_ch_immediate.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":INIT1:IMM",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.1223"
+        },
+        "SNA5012A": {
+          "scpi": ":INIT1",
+          "reference": "https://siglentna.com/download/22427/#page=423",
+          "locator": "EN05A · PDF 423"
+        }
+      }
+    },
+    {
+      "id": "correction",
+      "title": "校正开关",
+      "group": "状态",
+      "unit": "当前状态，不保证校准有效",
+      "access": "r",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SENS1:CORR:STAT?",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/command_reference/sense/scpi_sense_ch_correction_state.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":SENS1:CORR:STAT?",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.1360"
+        },
+        "SNA5012A": {
+          "scpi": ":SENS1:CORR:STAT?",
+          "reference": "https://siglentna.com/download/22427/#page=90",
+          "locator": "EN05A · PDF 90"
+        }
+      }
+    },
+    {
+      "id": "format",
+      "title": "数据格式",
+      "group": "数据",
+      "unit": "读曲线需 ASCII",
+      "access": "r",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":FORM:DATA?",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/command_reference/format/scpi_format_data.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":FORM:DATA?",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.1215"
+        },
+        "SNA5012A": {
+          "scpi": ":FORM:DATA?",
+          "reference": "https://siglentna.com/download/22427/#page=170",
+          "locator": "EN05A · PDF 170"
+        }
+      }
+    },
+    {
+      "id": "axis",
+      "title": "频率轴",
+      "group": "数据",
+      "unit": "Hz × N",
+      "access": "r",
+      "panel": true,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SENS1:FREQ:DATA?",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/reading-writing_measurement_data/data_transfer_format.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":CALC1:DATA:STIM?",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.932"
+        },
+        "SNA5012A": {
+          "scpi": ":SENS1:FREQ:DATA?",
+          "reference": "https://siglentna.com/download/22427/#page=174",
+          "locator": "EN05A · PDF 174"
+        }
+      }
+    },
+    {
+      "id": "response",
+      "title": "复数 S 参数",
+      "group": "数据",
+      "unit": "实部、虚部交错排列",
+      "access": "r",
+      "panel": true,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SENS1:DATA:CORR? {s}",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/command_reference/sense/scpi.sense%28ch%29.data.corrdata.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":CALC:DATA:TRAC? '{name}', SDAT",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.932"
+        },
+        "SNA5012A": {
+          "scpi": ":CALC1:TRAC{trace}:DATA:SDAT?",
+          "reference": "https://siglentna.com/download/22427/#page=173",
+          "locator": "EN05A · PDF 173"
+        }
+      }
+    },
+    {
+      "id": "avg",
+      "title": "平均开关",
+      "group": "状态",
+      "unit": "ON / OFF",
+      "access": "r",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SENS1:AVER?",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/setting_up_analyzer/configuring_measurement_conditions.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":SENS1:AVER?",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.1276"
+        },
+        "SNA5012A": {
+          "scpi": ":SENS1:AVER?",
+          "reference": "https://siglentna.com/download/22427/#page=38",
+          "locator": "EN05A · PDF 38"
+        }
+      }
+    },
+    {
+      "id": "avgcount",
+      "title": "平均次数",
+      "group": "状态",
+      "unit": "次",
+      "access": "r",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SENS1:AVER:COUN?",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/setting_up_analyzer/configuring_measurement_conditions.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":SENS1:AVER:COUN?",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.1277"
+        },
+        "SNA5012A": {
+          "scpi": ":SENS1:AVER:COUN?",
+          "reference": "https://siglentna.com/download/22427/#page=39",
+          "locator": "EN05A · PDF 39"
+        }
+      }
+    },
+    {
+      "id": "time",
+      "title": "扫描时间",
+      "group": "状态",
+      "unit": "s",
+      "access": "r",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SENS1:SWE:TIME?",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/setting_up_analyzer/configuring_measurement_conditions.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":SENS1:SWE:TIME?",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.1440"
+        },
+        "SNA5012A": {
+          "scpi": ":SENS1:SWE:TIME?",
+          "reference": "https://siglentna.com/download/22427/#page=359",
+          "locator": "EN05A · PDF 359"
+        }
+      }
+    },
+    {
+      "id": "resolve",
+      "title": "核对迹线",
+      "group": "数据",
+      "unit": "查询实际测量参数",
+      "access": "r",
+      "panel": true,
+      "profiles": {
+        "ZNB8": {
+          "scpi": ":CALC1:PAR:CAT?",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "第 68 版 · p.1051"
+        },
+        "SNA5012A": {
+          "scpi": ":CALC1:PAR{trace}:DEF?",
+          "reference": "https://siglentna.com/download/22427/#page=282",
+          "locator": "EN05A · PDF 282"
+        }
+      }
+    },
+    {
+      "id": "opc",
+      "title": "操作完成同步",
+      "group": "系统",
+      "unit": "1 完成",
+      "access": "r",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": "*OPC?",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/home.htm",
+          "locator": "IEEE 488.2"
+        },
+        "ZNB8": {
+          "scpi": "*OPC?",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "IEEE 488.2"
+        },
+        "SNA5012A": {
+          "scpi": "*OPC?",
+          "reference": "https://siglentna.com/download/22427/#page=34",
+          "locator": "EN05A · Common"
+        }
+      }
+    },
+    {
+      "id": "err",
+      "title": "系统错误队列",
+      "group": "系统",
+      "unit": "错误码与描述",
+      "access": "r",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SYST:ERR?",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/home.htm",
+          "locator": "SYSTem"
+        },
+        "ZNB8": {
+          "scpi": ":SYST:ERR?",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "SYSTem"
+        },
+        "SNA5012A": {
+          "scpi": ":SYST:ERR?",
+          "reference": "https://siglentna.com/download/22427/#page=34",
+          "locator": "EN05A · SYSTem"
+        }
+      }
+    },
+    {
+      "id": "rst",
+      "title": "系统复位",
+      "group": "系统",
+      "unit": "恢复默认状态",
+      "access": "w",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": "*RST",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/home.htm",
+          "locator": "IEEE 488.2"
+        },
+        "ZNB8": {
+          "scpi": "*RST",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "IEEE 488.2"
+        },
+        "SNA5012A": {
+          "scpi": "*RST",
+          "reference": "https://siglentna.com/download/22427/#page=34",
+          "locator": "EN05A · Common"
+        }
+      }
+    },
+    {
+      "id": "center",
+      "title": "中心频率",
+      "group": "扫频",
+      "unit": "Hz",
+      "access": "rw",
+      "panel": true,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SENS1:FREQ:CENT",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/setting_up_analyzer/configuring_measurement_conditions.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":SENS1:FREQ:CENT",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "SENSe:FREQuency"
+        },
+        "SNA5012A": {
+          "scpi": ":SENS1:FREQ:CENT",
+          "reference": "https://siglentna.com/download/22427/#page=176",
+          "locator": "EN05A · PDF 176"
+        }
+      }
+    },
+    {
+      "id": "span",
+      "title": "扫宽 Span",
+      "group": "扫频",
+      "unit": "Hz",
+      "access": "rw",
+      "panel": true,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":SENS1:FREQ:SPAN",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/setting_up_analyzer/configuring_measurement_conditions.htm",
+          "locator": "E5071C WebHelp"
+        },
+        "ZNB8": {
+          "scpi": ":SENS1:FREQ:SPAN",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "SENSe:FREQuency"
+        },
+        "SNA5012A": {
+          "scpi": ":SENS1:FREQ:SPAN",
+          "reference": "https://siglentna.com/download/22427/#page=178",
+          "locator": "EN05A · PDF 178"
+        }
+      }
+    },
+    {
+      "id": "fdata",
+      "title": "格式化迹线曲线 FDAT",
+      "group": "数据",
+      "unit": "当前显示格式数组",
+      "access": "r",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":CALC1:DATA:FDAT?",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/reading-writing_measurement_data/data_transfer_format.htm",
+          "locator": "CALCulate:DATA"
+        },
+        "ZNB8": {
+          "scpi": ":CALC1:DATA:TRAC? '{name}', FDAT",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "CALCulate:DATA"
+        },
+        "SNA5012A": {
+          "scpi": ":CALC1:TRAC{trace}:DATA:FDAT?",
+          "reference": "https://siglentna.com/download/22427/#page=172",
+          "locator": "EN05A · PDF 172"
+        }
+      }
+    },
+    {
+      "id": "dispform",
+      "title": "迹线显示格式",
+      "group": "迹线",
+      "unit": "MLOG / PHAS / SMIT / SWR / GDEL",
+      "access": "rw",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":CALC1:FORM",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/home.htm",
+          "locator": "CALCulate:FORMat"
+        },
+        "ZNB8": {
+          "scpi": ":CALC1:FORM",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "CALCulate:FORMat"
+        },
+        "SNA5012A": {
+          "scpi": ":CALC1:TRAC{trace}:FORM",
+          "reference": "https://siglentna.com/download/22427/#page=170",
+          "locator": "EN05A · CALCulate"
+        }
+      }
+    },
+    {
+      "id": "m1stat",
+      "title": "标记 1 开关",
+      "group": "标记",
+      "unit": "ON / OFF",
+      "access": "rw",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":CALC1:MARK1:STAT",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/home.htm",
+          "locator": "CALCulate:MARKer"
+        },
+        "ZNB8": {
+          "scpi": ":CALC1:MARK1:STAT",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "CALCulate:MARKer"
+        },
+        "SNA5012A": {
+          "scpi": ":CALC1:TRAC1:MARK1:STAT",
+          "reference": "https://siglentna.com/download/22427/#page=215",
+          "locator": "EN05A · MARKer"
+        }
+      }
+    },
+    {
+      "id": "m1x",
+      "title": "标记 1 频率",
+      "group": "标记",
+      "unit": "Hz",
+      "access": "rw",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":CALC1:MARK1:X",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/home.htm",
+          "locator": "CALCulate:MARKer"
+        },
+        "ZNB8": {
+          "scpi": ":CALC1:MARK1:X",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "CALCulate:MARKer"
+        },
+        "SNA5012A": {
+          "scpi": ":CALC1:TRAC1:MARK1:X",
+          "reference": "https://siglentna.com/download/22427/#page=216",
+          "locator": "EN05A · MARKer"
+        }
+      }
+    },
+    {
+      "id": "m1y",
+      "title": "标记 1 读数",
+      "group": "标记",
+      "unit": "当前格式值",
+      "access": "r",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":CALC1:MARK1:Y?",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/home.htm",
+          "locator": "CALCulate:MARKer"
+        },
+        "ZNB8": {
+          "scpi": ":CALC1:MARK1:Y?",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "CALCulate:MARKer"
+        },
+        "SNA5012A": {
+          "scpi": ":CALC1:TRAC1:MARK1:Y?",
+          "reference": "https://siglentna.com/download/22427/#page=217",
+          "locator": "EN05A · MARKer"
+        }
+      }
+    },
+    {
+      "id": "m1peak",
+      "title": "标记 1 寻峰",
+      "group": "标记",
+      "unit": "移至最大值",
+      "access": "w",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":CALC1:MARK1:FUNC:EXEC",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/home.htm",
+          "locator": "CALCulate:MARKer"
+        },
+        "ZNB8": {
+          "scpi": ":CALC1:MARK1:FUNC:EXEC MAX",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "CALCulate:MARKer"
+        },
+        "SNA5012A": {
+          "scpi": ":CALC1:TRAC1:MARK1:FUNC:EXEC",
+          "reference": "https://siglentna.com/download/22427/#page=210",
+          "locator": "EN05A · MARKer"
+        }
+      }
+    },
+    {
+      "id": "edelay",
+      "title": "电延迟补偿",
+      "group": "校准",
+      "unit": "s",
+      "access": "rw",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":CALC1:CORR:EDEL:TIME",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/home.htm",
+          "locator": "CORRection"
+        },
+        "ZNB8": {
+          "scpi": ":SENS1:CORR:EDEL1:TIME",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "CORRection"
+        },
+        "SNA5012A": {
+          "scpi": ":CALC1:TRAC1:CORR:EDEL:TIME",
+          "reference": "https://siglentna.com/download/22427/#page=95",
+          "locator": "EN05A · CORRection"
+        }
+      }
+    },
+    {
+      "id": "rfout",
+      "title": "射频激励输出开关",
+      "group": "功率",
+      "unit": "ON / OFF",
+      "access": "rw",
+      "panel": false,
+      "profiles": {
+        "E5071C": {
+          "scpi": ":OUTP:STAT",
+          "reference": "https://helpfiles.keysight.com/csg/e5071c/home.htm",
+          "locator": "OUTPut"
+        },
+        "ZNB8": {
+          "scpi": ":OUTP:STAT",
+          "reference": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html",
+          "locator": "OUTPut"
+        },
+        "SNA5012A": {
+          "scpi": ":OUTP:STAT",
+          "reference": "https://siglentna.com/download/22427/#page=280",
+          "locator": "EN05A · OUTPut"
+        }
+      }
+    }
+  ]
+}

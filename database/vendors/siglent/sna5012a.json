@@ -1,0 +1,69 @@
+{
+  "schema_version": "0.1-draft",
+  "id": "siglent.sna5012a",
+  "category": "vna",
+  "vendor": "siglent",
+  "brand": "SIGLENT",
+  "name_zh": "鼎阳科技",
+  "series": "SNA5000A",
+  "model": "SNA5012A",
+  "operation_id": "vna.sparameter.read_existing",
+  "page": "#siglent-sna5012a",
+  "address": "trace_index",
+  "label": "按迹线号",
+  "note": "查询候选迹线的测量参数，确认 S21 后按编号读取。",
+  "guard": "示例使用通道 1 的第 2 条迹线。只有查询结果为 S21，且目标明确时，才能继续读取这条迹线。",
+  "example_queries": [
+    {
+      "role": "resolve",
+      "query": ":CALC1:PAR2:DEF?",
+      "meaning": "检查第 2 条迹线实际测量的参数，不能凭编号推断。",
+      "source_id": "ref1"
+    },
+    {
+      "role": "response",
+      "query": ":CALC1:TRAC2:DATA:SDAT?",
+      "meaning": "读取已核对的第 2 条迹线，按实部、虚部配对。",
+      "source_id": "ref2"
+    },
+    {
+      "role": "axis",
+      "query": ":SENS1:FREQ:DATA?",
+      "meaning": "取回通道 1 的测量频点，保留实际扫频顺序。",
+      "source_id": "ref3"
+    }
+  ],
+  "caveat": "手册 §3.2.15 的标题括号与命令表存在差异，此处依据表内语法和示例采用 SDAT，仍需真机复核。",
+  "manual": "SNA5000A 编程手册 · PG09050_E01A",
+  "sources": [
+    {
+      "id": "ref1",
+      "label": "迹线定义 · §3.2.1",
+      "url": "https://siglentna.com/wp-content/uploads/dlm_uploads/2021/10/SNA5000A_ProgrammingGuide_PG09050_E01A.pdf#page=18"
+    },
+    {
+      "id": "ref2",
+      "label": "校正数据 · §3.2.15",
+      "url": "https://siglentna.com/wp-content/uploads/dlm_uploads/2021/10/SNA5000A_ProgrammingGuide_PG09050_E01A.pdf#page=24"
+    },
+    {
+      "id": "ref3",
+      "label": "频率轴 · §3.4.90",
+      "url": "https://siglentna.com/wp-content/uploads/dlm_uploads/2021/10/SNA5000A_ProgrammingGuide_PG09050_E01A.pdf#page=122"
+    },
+    {
+      "id": "ref4",
+      "label": "系列与型号对照",
+      "url": "https://siglentna.com/vector-network-analyzer/sna5000a/"
+    }
+  ],
+  "evidence": {
+    "scope": "query_examples",
+    "manual": true,
+    "replay": false,
+    "hardware": false,
+    "firmware": null,
+    "options": null
+  },
+  "executable": false
+}

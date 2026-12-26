@@ -1,0 +1,50 @@
+{
+  "category": "generator",
+  "brand": "R&S",
+  "series": "SMB100A / SMB100B / SMW200A",
+  "models": [
+    "SMB100A",
+    "SMB100B",
+    "SMBV100B",
+    "SMW200A",
+    "SMC100A",
+    "SGS100A"
+  ],
+  "manual": {
+    "url": "https://www.rohde-schwarz.com/manual/smb100a/",
+    "edition": "R&S SMB / SMW SCPI Reference",
+    "modelsUrl": "https://www.rohde-schwarz.com/manual/smw200a/"
+  },
+  "note": "适用于 R&S 射频与矢量信号源。开启射频输出 (:OUTP1:STAT ON) 前请核对功率电平与负载安全。",
+  "operations": [
+    {"id": "idn", "title": "设备识别", "scpi": "*IDN?", "unit": "厂商/型号/序列号/固件", "locator": "Common", "group": "系统", "access": "r"},
+    {"id": "opc", "title": "操作完成同步", "scpi": "*OPC?", "unit": "1 完成", "locator": "Common", "group": "系统", "access": "r"},
+    {"id": "err", "title": "错误队列", "scpi": ":SYST:ERR?", "unit": "错误码与描述", "locator": "SYSTem", "group": "系统", "access": "r"},
+    {"id": "rst", "title": "系统复位", "scpi": "*RST", "unit": "恢复默认状态", "locator": "Common", "group": "系统", "access": "w"},
+    {"id": "cw", "title": "载波频率 CW", "scpi": ":SOUR1:FREQ:CW", "unit": "Hz", "locator": "SOURce:FREQuency", "group": "射频", "access": "rw"},
+    {"id": "freqMode", "title": "频率模式", "scpi": ":SOUR1:FREQ:MODE", "unit": "CW / FIX / SWE / LIST", "locator": "SOURce:FREQuency", "group": "射频", "access": "rw"},
+    {"id": "freqOffs", "title": "频率偏置", "scpi": ":SOUR1:FREQ:OFFS", "unit": "Hz", "locator": "SOURce:FREQuency", "group": "射频", "access": "rw"},
+    {"id": "phase", "title": "载波相位偏移", "scpi": ":SOUR1:PHAS", "unit": "deg", "locator": "SOURce:PHASe", "group": "射频", "access": "rw"},
+    {"id": "level", "title": "射频输出功率", "scpi": ":SOUR1:POW:LEV:IMM:AMPL", "unit": "dBm", "locator": "SOURce:POWer", "group": "功率", "access": "rw"},
+    {"id": "powMode", "title": "功率模式", "scpi": ":SOUR1:POW:MODE", "unit": "CW / FIX / SWE", "locator": "SOURce:POWer", "group": "功率", "access": "rw"},
+    {"id": "powLim", "title": "最大功率限制", "scpi": ":SOUR1:POW:LIM:AMPL", "unit": "dBm", "locator": "SOURce:POWer", "group": "功率", "access": "rw"},
+    {"id": "alc", "title": "自动电平控制 ALC", "scpi": ":SOUR1:POW:ALC:STAT", "unit": "AUTO / ON / OFF", "locator": "SOURce:POWer:ALC", "group": "功率", "access": "rw"},
+    {"id": "rf", "title": "射频输出开关", "scpi": ":OUTP1:STAT", "unit": "ON / OFF", "locator": "OUTPut", "group": "输出", "access": "rw"},
+    {"id": "mod", "title": "总调制开关", "scpi": ":SOUR1:MOD:STAT", "unit": "ON / OFF", "locator": "MODulation", "group": "调制", "access": "rw"},
+    {"id": "amState", "title": "AM 调幅开关", "scpi": ":SOUR1:AM1:STAT", "unit": "ON / OFF", "locator": "SOURce:AM", "group": "调制", "access": "rw"},
+    {"id": "amDepth", "title": "AM 调制深度", "scpi": ":SOUR1:AM1:DEPT", "unit": "%", "locator": "SOURce:AM", "group": "调制", "access": "rw"},
+    {"id": "fmState", "title": "FM 调频开关", "scpi": ":SOUR1:FM1:STAT", "unit": "ON / OFF", "locator": "SOURce:FM", "group": "调制", "access": "rw"},
+    {"id": "fmDev", "title": "FM 最大频偏", "scpi": ":SOUR1:FM1:DEV", "unit": "Hz", "locator": "SOURce:FM", "group": "调制", "access": "rw"},
+    {"id": "pmState", "title": "PM 调相开关", "scpi": ":SOUR1:PM1:STAT", "unit": "ON / OFF", "locator": "SOURce:PM", "group": "调制", "access": "rw"},
+    {"id": "pulmState", "title": "脉冲调制开关", "scpi": ":SOUR1:PULM:STAT", "unit": "ON / OFF", "locator": "SOURce:PULM", "group": "脉冲", "access": "rw"},
+    {"id": "pulmPer", "title": "脉冲周期", "scpi": ":SOUR1:PULM:PER", "unit": "s", "locator": "SOURce:PULM", "group": "脉冲", "access": "rw"},
+    {"id": "pulmWid", "title": "脉冲宽度", "scpi": ":SOUR1:PULM:WIDT", "unit": "s", "locator": "SOURce:PULM", "group": "脉冲", "access": "rw"},
+    {"id": "iqState", "title": "I/Q 矢量调制开关", "scpi": ":SOUR1:IQ:STAT", "unit": "ON / OFF（矢量机型）", "locator": "SOURce:IQ", "group": "调制", "access": "rw"},
+    {"id": "start", "title": "扫频起始频率", "scpi": ":SOUR1:FREQ:STAR", "unit": "Hz", "locator": "SWEep:FREQuency", "group": "扫频", "access": "rw"},
+    {"id": "stop", "title": "扫频终止频率", "scpi": ":SOUR1:FREQ:STOP", "unit": "Hz", "locator": "SWEep:FREQuency", "group": "扫频", "access": "rw"},
+    {"id": "swePoints", "title": "扫频点数", "scpi": ":SOUR1:SWE:FREQ:POIN", "unit": "点", "locator": "SWEep:FREQuency", "group": "扫频", "access": "rw"},
+    {"id": "dwell", "title": "扫频驻留时间", "scpi": ":SOUR1:SWE:FREQ:DWEL", "unit": "s", "locator": "SWEep:FREQuency", "group": "扫频", "access": "rw"},
+    {"id": "rosc", "title": "10 MHz 参考时钟源", "scpi": ":SOUR:ROSC:SOUR", "unit": "INT / EXT", "locator": "ROSCillator", "group": "参考", "access": "rw"}
+  ],
+  "evidence": {"manual": true, "replay": false, "hardware": false, "firmware": null}
+}

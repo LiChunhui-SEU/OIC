@@ -1,0 +1,46 @@
+{
+  "category": "vna",
+  "brand": "RIGOL",
+  "series": "RSA3000N / RSA5000N (VNA)",
+  "models": [
+    "RSA3015N",
+    "RSA3030N",
+    "RSA3045N",
+    "RSA5032N",
+    "RSA5065N"
+  ],
+  "manual": {
+    "url": "https://www.rigol.com/products/spectrum-analyzers/rsa3000n.html",
+    "edition": "RIGOL RSA3000N / RSA5000N Programming Guide (VNA Mode)"
+  },
+  "note": "适用于普源 RSA3000N / RSA5000N 实时频谱仪的矢量网络分析（VNA）模式。使用前需切至 VNA 模式 (:INST:SEL VNA)。",
+  "operations": [
+    {"id": "idn", "title": "设备识别", "scpi": "*IDN?", "unit": "厂商/型号/序列号/固件", "locator": "Common", "group": "系统", "access": "r"},
+    {"id": "opc", "title": "操作完成同步", "scpi": "*OPC?", "unit": "1 完成", "locator": "Common", "group": "系统", "access": "r"},
+    {"id": "err", "title": "错误队列", "scpi": ":SYST:ERR?", "unit": "错误码与描述", "locator": "SYSTem", "group": "系统", "access": "r"},
+    {"id": "mode", "title": "切换至 VNA 模式", "scpi": ":INST:SEL", "unit": "VNA / GPSA / RTSA", "locator": "INSTrument", "group": "系统", "access": "rw"},
+    {"id": "start", "title": "起始频率", "scpi": ":SENS1:FREQ:STAR", "unit": "Hz", "locator": "FREQuency", "group": "扫频", "access": "rw"},
+    {"id": "stop", "title": "终止频率", "scpi": ":SENS1:FREQ:STOP", "unit": "Hz", "locator": "FREQuency", "group": "扫频", "access": "rw"},
+    {"id": "center", "title": "中心频率", "scpi": ":SENS1:FREQ:CENT", "unit": "Hz", "locator": "FREQuency", "group": "扫频", "access": "rw"},
+    {"id": "span", "title": "扫宽 Span", "scpi": ":SENS1:FREQ:SPAN", "unit": "Hz", "locator": "FREQuency", "group": "扫频", "access": "rw"},
+    {"id": "points", "title": "扫描点数", "scpi": ":SENS1:SWE:POIN", "unit": "点", "locator": "SWEep", "group": "扫频", "access": "rw"},
+    {"id": "ifbw", "title": "中频带宽 IFBW", "scpi": ":SENS1:BAND", "unit": "Hz", "locator": "BANDwidth", "group": "带宽", "access": "rw"},
+    {"id": "power", "title": "源输出功率", "scpi": ":SOUR1:POW:LEV:IMM:AMPL", "unit": "dBm", "locator": "SOURce", "group": "功率", "access": "rw"},
+    {"id": "traceParam", "title": "迹线 1 测量参数", "scpi": ":CALC1:TRAC1:MEAS", "unit": "S11 / S21 / DTF", "locator": "CALCulate", "group": "迹线", "access": "rw"},
+    {"id": "dispForm", "title": "显示格式", "scpi": ":CALC1:FORM", "unit": "MLOG / PHAS / SMIT / SWR / GDEL", "locator": "CALCulate:FORMat", "group": "迹线", "access": "rw"},
+    {"id": "dataForm", "title": "数据传输格式", "scpi": ":FORM:DATA", "unit": "ASC / REAL,32", "locator": "FORMat", "group": "数据", "access": "rw"},
+    {"id": "sdat", "title": "读取复数 S 参数 SDAT", "scpi": ":CALC1:DATA:SDAT?", "unit": "Re,Im × N", "locator": "CALCulate:DATA", "group": "数据", "access": "r", "array": true},
+    {"id": "fdat", "title": "读取格式化曲线 FDAT", "scpi": ":CALC1:DATA:FDAT?", "unit": "当前显示格式数组", "locator": "CALCulate:DATA", "group": "数据", "access": "r", "array": true},
+    {"id": "freqAxis", "title": "频率轴数组", "scpi": ":SENS1:FREQ:DATA?", "unit": "Hz × N", "locator": "FREQuency", "group": "数据", "access": "r", "array": true},
+    {"id": "m1State", "title": "标记 1 开关", "scpi": ":CALC1:MARK1:STAT", "unit": "ON / OFF", "locator": "MARKer", "group": "标记", "access": "rw"},
+    {"id": "m1Peak", "title": "标记 1 寻峰", "scpi": ":CALC1:MARK1:MAX", "unit": "最大值搜索", "locator": "MARKer", "group": "标记", "access": "w"},
+    {"id": "m1Min", "title": "标记 1 寻谷", "scpi": ":CALC1:MARK1:MIN", "unit": "最小值搜索", "locator": "MARKer", "group": "标记", "access": "w"},
+    {"id": "m1X", "title": "标记 1 频率", "scpi": ":CALC1:MARK1:X", "unit": "Hz", "locator": "MARKer", "group": "标记", "access": "rw"},
+    {"id": "m1Y", "title": "标记 1 读数", "scpi": ":CALC1:MARK1:Y?", "unit": "当前单位", "locator": "MARKer", "group": "标记", "access": "r"},
+    {"id": "cont", "title": "连续扫描开关", "scpi": ":INIT1:CONT", "unit": "ON / OFF", "locator": "INITiate", "group": "触发", "access": "rw"},
+    {"id": "single", "title": "单次触发扫描", "scpi": ":INIT1:IMM", "unit": "配合 *OPC? 等待", "locator": "INITiate", "group": "触发", "access": "w"},
+    {"id": "avg", "title": "平均开关", "scpi": ":SENS1:AVER:STAT", "unit": "ON / OFF", "locator": "AVERage", "group": "平均", "access": "rw"},
+    {"id": "corr", "title": "校准状态", "scpi": ":SENS1:CORR:STAT", "unit": "ON / OFF", "locator": "CORRection", "group": "校准", "access": "rw"}
+  ],
+  "evidence": {"manual": true, "replay": false, "hardware": false, "firmware": null}
+}

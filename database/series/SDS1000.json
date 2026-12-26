@@ -1,0 +1,269 @@
+{
+  "category": "scope",
+  "brand": "SIGLENT",
+  "series": "SDS1000X-E",
+  "models": [
+    "SDS1104X-E",
+    "SDS1204X-E",
+    "SDS1202X-E"
+  ],
+  "manual": {
+    "url": "https://siglentna.com/wp-content/uploads/dlm_uploads/2025/11/SDS1000-SeriesSDS2000XSDS2000X-E_ProgrammingGuide_EN02E.pdf",
+    "edition": "EN02E",
+    "modelsUrl": "https://siglentna.com/digital-oscilloscopes/sds1000x-e-series-super-phosphor-oscilloscopes/"
+  },
+  "note": "使用鼎阳原生命令。C1 为通道 1，响应可能附带字段名和单位。",
+  "operations": [
+    {
+      "id": "scale",
+      "title": "水平时基",
+      "scpi": "TDIV?",
+      "unit": "s/div",
+      "page": 173,
+      "group": "时基",
+      "access": "r"
+    },
+    {
+      "id": "delay",
+      "title": "触发延时",
+      "scpi": "TRDL?",
+      "unit": "s",
+      "page": 174,
+      "group": "时基",
+      "access": "r"
+    },
+    {
+      "id": "vdiv",
+      "title": "CH1 垂直刻度",
+      "scpi": "C1:VDIV?",
+      "unit": "V/div",
+      "page": 49,
+      "group": "通道",
+      "access": "r"
+    },
+    {
+      "id": "offset",
+      "title": "CH1 偏置",
+      "scpi": "C1:OFST?",
+      "unit": "V",
+      "page": 45,
+      "group": "通道",
+      "access": "r"
+    },
+    {
+      "id": "display",
+      "title": "CH1 显示",
+      "scpi": "C1:TRA?",
+      "unit": "开关",
+      "page": 47,
+      "group": "通道",
+      "access": "r"
+    },
+    {
+      "id": "coupling",
+      "title": "CH1 耦合",
+      "scpi": "C1:CPL?",
+      "unit": "模式",
+      "page": 44,
+      "group": "通道",
+      "access": "r"
+    },
+    {
+      "id": "sample",
+      "title": "采样率",
+      "scpi": "SARA?",
+      "unit": "Sa/s",
+      "page": 35,
+      "group": "采集",
+      "access": "r"
+    },
+    {
+      "id": "frequency",
+      "title": "CH1 频率",
+      "scpi": "C1:PAVA? FREQ",
+      "unit": "Hz",
+      "page": 118,
+      "group": "测量",
+      "access": "r"
+    },
+    {
+      "id": "period",
+      "title": "CH1 周期",
+      "scpi": "C1:PAVA? PER",
+      "unit": "s",
+      "page": 118,
+      "group": "测量",
+      "access": "r"
+    },
+    {
+      "id": "vpp",
+      "title": "CH1 峰峰值",
+      "scpi": "C1:PAVA? PKPK",
+      "unit": "V",
+      "page": 118,
+      "group": "测量",
+      "access": "r"
+    },
+    {
+      "id": "rise",
+      "title": "CH1 上升时间",
+      "scpi": "C1:PAVA? RISE",
+      "unit": "s",
+      "page": 118,
+      "group": "测量",
+      "access": "r"
+    },
+    {
+      "id": "fall",
+      "title": "CH1 下降时间",
+      "scpi": "C1:PAVA? FALL",
+      "unit": "s",
+      "page": 118,
+      "group": "测量",
+      "access": "r"
+    },
+    {
+      "id": "idn",
+      "title": "设备识别",
+      "scpi": "*IDN?",
+      "unit": "厂商/型号/序列号/固件",
+      "locator": "Common",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "opc",
+      "title": "操作完成同步",
+      "scpi": "*OPC?",
+      "unit": "1 完成",
+      "locator": "Common",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "stop",
+      "title": "停止采集",
+      "scpi": "STOP",
+      "unit": "停止触发",
+      "locator": "ACQuire",
+      "group": "采集",
+      "access": "w"
+    },
+    {
+      "id": "arm",
+      "title": "单次触发就绪",
+      "scpi": "ARM",
+      "unit": "单次采集",
+      "locator": "ACQuire",
+      "group": "采集",
+      "access": "w"
+    },
+    {
+      "id": "trigMode",
+      "title": "触发模式",
+      "scpi": "TRMD",
+      "unit": "AUTO / NORM / SINGLE / STOP",
+      "locator": "TRIGger",
+      "group": "触发",
+      "access": "rw"
+    },
+    {
+      "id": "trigSlope",
+      "title": "CH1 触发斜率",
+      "scpi": "C1:TRSL",
+      "unit": "POS / NEG / WINDOW",
+      "locator": "TRIGger",
+      "group": "触发",
+      "access": "rw"
+    },
+    {
+      "id": "trigLevel",
+      "title": "CH1 触发电平",
+      "scpi": "C1:TRLV",
+      "unit": "V",
+      "locator": "TRIGger",
+      "group": "触发",
+      "access": "rw"
+    },
+    {
+      "id": "bwLimit",
+      "title": "CH1 带宽限制",
+      "scpi": "BWL",
+      "unit": "C1,ON / C1,OFF",
+      "locator": "CHANnel",
+      "group": "通道",
+      "access": "rw"
+    },
+    {
+      "id": "probe",
+      "title": "CH1 探头衰减比",
+      "scpi": "C1:ATTN",
+      "unit": "倍率",
+      "locator": "CHANnel",
+      "group": "通道",
+      "access": "rw"
+    },
+    {
+      "id": "memSize",
+      "title": "存储深度",
+      "scpi": "MSIZ",
+      "unit": "7K / 70K / 700K / 7M / 14M",
+      "locator": "ACQuire",
+      "group": "采集",
+      "access": "rw"
+    },
+    {
+      "id": "wfSetup",
+      "title": "波形传输分帧设置",
+      "scpi": "WFSU SP,0,NP,0,FP,0",
+      "unit": "稀疏/点数/起点",
+      "locator": "WAVeform",
+      "group": "波形",
+      "access": "w"
+    },
+    {
+      "id": "wfDesc",
+      "title": "CH1 波形描述符",
+      "scpi": "C1:WF? DESC",
+      "unit": "346 字节二进制头",
+      "locator": "WAVeform",
+      "group": "波形",
+      "access": "r",
+      "array": true
+    },
+    {
+      "id": "wfData",
+      "title": "读取 CH1 波形数据",
+      "scpi": "C1:WF? DAT2",
+      "unit": "8-bit 二进制波形数组",
+      "locator": "WAVeform",
+      "group": "波形",
+      "access": "r",
+      "array": true
+    },
+    {
+      "id": "vrms",
+      "title": "CH1 有效值测量",
+      "scpi": "C1:PAVA? RMS",
+      "unit": "V",
+      "locator": "MEASure",
+      "group": "测量",
+      "access": "r"
+    },
+    {
+      "id": "duty",
+      "title": "CH1 占空比测量",
+      "scpi": "C1:PAVA? DUTY",
+      "unit": "%",
+      "locator": "MEASure",
+      "group": "测量",
+      "access": "r"
+    }
+  ],
+  "evidence": {
+    "manual": true,
+    "replay": false,
+    "hardware": false,
+    "firmware": null
+  }
+}

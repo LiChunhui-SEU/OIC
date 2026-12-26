@@ -1,0 +1,285 @@
+{
+  "category": "spectrum",
+  "brand": "SIGLENT",
+  "series": "SSA3000X",
+  "models": [
+    "SSA3021X",
+    "SSA3032X"
+  ],
+  "manual": {
+    "url": "https://siglentna.com/wp-content/uploads/dlm_uploads/2017/10/SSA3000X_ProgrammingGuide_PG0703X_E03D.pdf",
+    "edition": "E03D",
+    "modelsUrl": "https://siglentna.com/spectrum-analyzers/ssa3000x-series-spectrum-analyzers/"
+  },
+  "note": "适用频谱分析模式（SA）。请先在仪表上确认对应模式和选件。读取标记前需开启标记 1。",
+  "operations": [
+    {
+      "id": "center",
+      "title": "中心频率",
+      "scpi": ":SENS:FREQ:CENT?",
+      "unit": "Hz",
+      "page": 17,
+      "group": "频率",
+      "access": "r"
+    },
+    {
+      "id": "span",
+      "title": "扫宽",
+      "scpi": ":SENS:FREQ:SPAN?",
+      "unit": "Hz",
+      "page": 19,
+      "group": "频率",
+      "access": "r"
+    },
+    {
+      "id": "start",
+      "title": "起始频率",
+      "scpi": ":SENS:FREQ:STAR?",
+      "unit": "Hz",
+      "page": 18,
+      "group": "频率",
+      "access": "r"
+    },
+    {
+      "id": "stop",
+      "title": "终止频率",
+      "scpi": ":SENS:FREQ:STOP?",
+      "unit": "Hz",
+      "page": 18,
+      "group": "频率",
+      "access": "r"
+    },
+    {
+      "id": "rbw",
+      "title": "分辨率带宽 RBW",
+      "scpi": ":SENS:BWID:RES?",
+      "unit": "Hz",
+      "page": 26,
+      "group": "带宽",
+      "access": "r"
+    },
+    {
+      "id": "vbw",
+      "title": "视频带宽 VBW",
+      "scpi": ":SENS:BWID:VID?",
+      "unit": "Hz",
+      "page": 27,
+      "group": "带宽",
+      "access": "r"
+    },
+    {
+      "id": "rbwauto",
+      "title": "自动 RBW",
+      "scpi": ":SENS:BWID:RES:AUTO?",
+      "unit": "开关",
+      "page": 26,
+      "group": "带宽",
+      "access": "r"
+    },
+    {
+      "id": "vbwauto",
+      "title": "自动 VBW",
+      "scpi": ":SENS:BWID:VID:AUTO?",
+      "unit": "开关",
+      "page": 27,
+      "group": "带宽",
+      "access": "r"
+    },
+    {
+      "id": "time",
+      "title": "扫描时间",
+      "scpi": ":SENS:SWE:TIME?",
+      "unit": "s",
+      "page": 33,
+      "group": "扫描",
+      "access": "r"
+    },
+    {
+      "id": "att",
+      "title": "输入衰减",
+      "scpi": ":SENS:POW:RF:ATT?",
+      "unit": "dB",
+      "page": 22,
+      "group": "幅度",
+      "access": "r"
+    },
+    {
+      "id": "ref",
+      "title": "参考电平",
+      "scpi": ":DISP:WIND:TRAC:Y:RLEV?",
+      "unit": "当前单位",
+      "page": 21,
+      "group": "幅度",
+      "access": "r"
+    },
+    {
+      "id": "mx",
+      "title": "标记 1 横坐标",
+      "scpi": ":CALC:MARK1:X?",
+      "unit": "Hz 或 s",
+      "page": 37,
+      "group": "标记",
+      "access": "r"
+    },
+    {
+      "id": "my",
+      "title": "标记 1 读数",
+      "scpi": ":CALC:MARK1:Y?",
+      "unit": "当前单位",
+      "page": 39,
+      "group": "标记",
+      "access": "r"
+    },
+    {
+      "id": "idn",
+      "title": "设备识别",
+      "scpi": "*IDN?",
+      "unit": "厂商/型号/序列号/固件",
+      "locator": "Common",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "opc",
+      "title": "操作完成同步",
+      "scpi": "*OPC?",
+      "unit": "1 完成",
+      "locator": "Common",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "err",
+      "title": "错误队列",
+      "scpi": ":SYST:ERR?",
+      "unit": "错误码与描述",
+      "locator": "SYSTem",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "attAuto",
+      "title": "自动衰减",
+      "scpi": ":SENS:POW:RF:ATT:AUTO",
+      "unit": "ON / OFF",
+      "locator": "POWer",
+      "group": "幅度",
+      "access": "rw"
+    },
+    {
+      "id": "preamp",
+      "title": "前置放大器",
+      "scpi": ":SENS:POW:RF:GAIN:STAT",
+      "unit": "ON / OFF",
+      "locator": "POWer",
+      "group": "幅度",
+      "access": "rw"
+    },
+    {
+      "id": "traceMode",
+      "title": "迹线 1 模式",
+      "scpi": ":TRAC1:MODE",
+      "unit": "WRIT / MAXH / MINH / VIEW / BLAN",
+      "locator": "TRACe",
+      "group": "迹线",
+      "access": "rw"
+    },
+    {
+      "id": "detector",
+      "title": "迹线 1 检波器",
+      "scpi": ":SENS:DET:TRAC1",
+      "unit": "POS / NEG / SAMP / AVER / NORM",
+      "locator": "DETector",
+      "group": "迹线",
+      "access": "rw"
+    },
+    {
+      "id": "dataForm",
+      "title": "数据传输格式",
+      "scpi": ":FORM:TRAC:DATA",
+      "unit": "ASC / REAL,32",
+      "locator": "FORMat",
+      "group": "迹线",
+      "access": "rw"
+    },
+    {
+      "id": "traceData",
+      "title": "读取迹线 1 频谱数据",
+      "scpi": ":TRAC:DATA? 1",
+      "unit": "幅度数组 × 751",
+      "locator": "TRACe:DATA",
+      "group": "迹线",
+      "access": "r",
+      "array": true
+    },
+    {
+      "id": "avgCount",
+      "title": "迹线平均次数",
+      "scpi": ":SENS:AVER:TRAC1:COUN",
+      "unit": "次",
+      "locator": "AVERage",
+      "group": "平均",
+      "access": "rw"
+    },
+    {
+      "id": "cont",
+      "title": "连续扫描开关",
+      "scpi": ":INIT:CONT",
+      "unit": "ON / OFF",
+      "locator": "INITiate",
+      "group": "触发",
+      "access": "rw"
+    },
+    {
+      "id": "single",
+      "title": "单次触发扫描",
+      "scpi": ":INIT:IMM",
+      "unit": "配合 *OPC? 等待",
+      "locator": "INITiate",
+      "group": "触发",
+      "access": "w"
+    },
+    {
+      "id": "trigSource",
+      "title": "触发源",
+      "scpi": ":TRIG:SEQ:SOUR",
+      "unit": "IMM / VID / EXT",
+      "locator": "TRIGger",
+      "group": "触发",
+      "access": "rw"
+    },
+    {
+      "id": "m1State",
+      "title": "标记 1 开关",
+      "scpi": ":CALC:MARK1:STAT",
+      "unit": "ON / OFF",
+      "locator": "MARKer",
+      "group": "标记",
+      "access": "rw"
+    },
+    {
+      "id": "m1Peak",
+      "title": "标记 1 寻峰",
+      "scpi": ":CALC:MARK1:MAX",
+      "unit": "移至最高峰",
+      "locator": "MARKer",
+      "group": "标记",
+      "access": "w"
+    },
+    {
+      "id": "m1Next",
+      "title": "标记 1 次峰",
+      "scpi": ":CALC:MARK1:MAX:NEXT",
+      "unit": "移至次高峰",
+      "locator": "MARKer",
+      "group": "标记",
+      "access": "w"
+    }
+  ],
+  "evidence": {
+    "manual": true,
+    "replay": false,
+    "hardware": false,
+    "firmware": null
+  }
+}

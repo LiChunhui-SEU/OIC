@@ -1,0 +1,300 @@
+{
+  "category": "spectrum",
+  "brand": "Keysight",
+  "series": "FieldFox A",
+  "models": [
+    "N9935A",
+    "N9936A",
+    "N9937A",
+    "N9938A",
+    "N9960A",
+    "N9961A",
+    "N9962A",
+    "N9913A",
+    "N9914A",
+    "N9915A",
+    "N9916A",
+    "N9917A",
+    "N9918A",
+    "N9950A",
+    "N9951A",
+    "N9952A"
+  ],
+  "manual": {
+    "url": "https://www.keysight.com/pa/en/assets/9921-02561/programming-guides/FFProgrammingHelp.pdf",
+    "edition": "9921-02561 · 2022",
+    "modelsUrl": "https://helpfiles.keysight.com/csg/A_Series_FieldFox_WebHelp/Chapter_1_Overview.htm"
+  },
+  "note": "适用频谱分析模式（SA）。请先在仪表上确认对应模式和选件。混合分析仪需要 SA 选件。",
+  "operations": [
+    {
+      "id": "mode",
+      "title": "当前工作模式",
+      "scpi": ":INST:SEL?",
+      "unit": "模式",
+      "page": 461,
+      "group": "模式",
+      "access": "r"
+    },
+    {
+      "id": "center",
+      "title": "中心频率",
+      "scpi": ":SENS:FREQ:CENT?",
+      "unit": "Hz",
+      "page": 636,
+      "group": "频率",
+      "access": "r"
+    },
+    {
+      "id": "span",
+      "title": "扫宽",
+      "scpi": ":SENS:FREQ:SPAN?",
+      "unit": "Hz",
+      "page": 640,
+      "group": "频率",
+      "access": "r"
+    },
+    {
+      "id": "start",
+      "title": "起始频率",
+      "scpi": ":SENS:FREQ:STAR?",
+      "unit": "Hz",
+      "page": 642,
+      "group": "频率",
+      "access": "r"
+    },
+    {
+      "id": "stop",
+      "title": "终止频率",
+      "scpi": ":SENS:FREQ:STOP?",
+      "unit": "Hz",
+      "page": 643,
+      "group": "频率",
+      "access": "r"
+    },
+    {
+      "id": "rbw",
+      "title": "分辨率带宽 RBW",
+      "scpi": ":SENS:BAND:RES?",
+      "unit": "Hz",
+      "page": 568,
+      "group": "带宽",
+      "access": "r"
+    },
+    {
+      "id": "vbw",
+      "title": "视频带宽 VBW",
+      "scpi": ":SENS:BAND:VID?",
+      "unit": "Hz",
+      "page": 569,
+      "group": "带宽",
+      "access": "r"
+    },
+    {
+      "id": "rbwauto",
+      "title": "自动 RBW",
+      "scpi": ":SENS:BAND:RES:AUTO?",
+      "unit": "开关",
+      "page": 568,
+      "group": "带宽",
+      "access": "r"
+    },
+    {
+      "id": "vbwauto",
+      "title": "自动 VBW",
+      "scpi": ":SENS:BAND:VID:AUTO?",
+      "unit": "开关",
+      "page": 571,
+      "group": "带宽",
+      "access": "r"
+    },
+    {
+      "id": "time",
+      "title": "扫描时间",
+      "scpi": ":SENS:SWE:TIME?",
+      "unit": "s",
+      "page": 739,
+      "group": "扫描",
+      "access": "r"
+    },
+    {
+      "id": "idn",
+      "title": "设备识别",
+      "scpi": "*IDN?",
+      "unit": "厂商/型号/序列号/固件",
+      "locator": "Common",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "opc",
+      "title": "操作完成同步",
+      "scpi": "*OPC?",
+      "unit": "1 完成",
+      "locator": "Common",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "err",
+      "title": "错误队列",
+      "scpi": ":SYST:ERR?",
+      "unit": "错误码与描述",
+      "locator": "SYSTem",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "points",
+      "title": "扫描点数",
+      "scpi": ":SENS:SWE:POIN",
+      "unit": "点",
+      "locator": "SWEep",
+      "group": "扫描",
+      "access": "rw"
+    },
+    {
+      "id": "ref",
+      "title": "参考电平",
+      "scpi": ":DISP:WIND:TRAC1:Y:RLEV",
+      "unit": "dBm",
+      "locator": "DISPlay",
+      "group": "幅度",
+      "access": "rw"
+    },
+    {
+      "id": "att",
+      "title": "输入衰减",
+      "scpi": ":SENS:POW:RF:ATT",
+      "unit": "dB",
+      "locator": "POWer",
+      "group": "幅度",
+      "access": "rw"
+    },
+    {
+      "id": "attAuto",
+      "title": "自动衰减",
+      "scpi": ":SENS:POW:RF:ATT:AUTO",
+      "unit": "ON / OFF",
+      "locator": "POWer",
+      "group": "幅度",
+      "access": "rw"
+    },
+    {
+      "id": "preamp",
+      "title": "前置放大器",
+      "scpi": ":SENS:POW:RF:GAIN:STAT",
+      "unit": "ON / OFF",
+      "locator": "POWer",
+      "group": "幅度",
+      "access": "rw"
+    },
+    {
+      "id": "traceType",
+      "title": "迹线 1 类型",
+      "scpi": ":TRAC1:TYPE",
+      "unit": "CLRW / MAXH / MINH / AVG / VIEW",
+      "locator": "TRACe",
+      "group": "迹线",
+      "access": "rw"
+    },
+    {
+      "id": "detector",
+      "title": "检波器",
+      "scpi": ":SENS:DET:FUNC",
+      "unit": "NORM / POS / NEG / SAMP / AVER",
+      "locator": "DETector",
+      "group": "迹线",
+      "access": "rw"
+    },
+    {
+      "id": "dataForm",
+      "title": "数据格式",
+      "scpi": ":FORM:DATA",
+      "unit": "ASC / REAL,32 / REAL,64",
+      "locator": "FORMat",
+      "group": "迹线",
+      "access": "rw"
+    },
+    {
+      "id": "traceData",
+      "title": "读取迹线 1 数据",
+      "scpi": ":TRAC1:DATA?",
+      "unit": "幅度数组 × N",
+      "locator": "TRACe:DATA",
+      "group": "迹线",
+      "access": "r",
+      "array": true
+    },
+    {
+      "id": "vnaSdat",
+      "title": "NA 模式复数 S 参数",
+      "scpi": ":CALC:DATA:SDAT?",
+      "unit": "Re,Im × N（需 NA 模式）",
+      "locator": "CALCulate:DATA",
+      "group": "迹线",
+      "access": "r",
+      "array": true
+    },
+    {
+      "id": "cont",
+      "title": "连续扫描开关",
+      "scpi": ":INIT:CONT",
+      "unit": "ON / OFF",
+      "locator": "INITiate",
+      "group": "触发",
+      "access": "rw"
+    },
+    {
+      "id": "single",
+      "title": "单次触发扫描",
+      "scpi": ":INIT:IMM",
+      "unit": "配合 *OPC? 等待",
+      "locator": "INITiate",
+      "group": "触发",
+      "access": "w"
+    },
+    {
+      "id": "m1State",
+      "title": "标记 1 开关",
+      "scpi": ":CALC:MARK1:STAT",
+      "unit": "ON / OFF",
+      "locator": "MARKer",
+      "group": "标记",
+      "access": "rw"
+    },
+    {
+      "id": "m1Peak",
+      "title": "标记 1 寻峰",
+      "scpi": ":CALC:MARK1:FUNC:MAX",
+      "unit": "移至最高峰",
+      "locator": "MARKer",
+      "group": "标记",
+      "access": "w"
+    },
+    {
+      "id": "m1X",
+      "title": "标记 1 频率",
+      "scpi": ":CALC:MARK1:X",
+      "unit": "Hz",
+      "locator": "MARKer",
+      "group": "标记",
+      "access": "rw"
+    },
+    {
+      "id": "m1Y",
+      "title": "标记 1 幅度",
+      "scpi": ":CALC:MARK1:Y?",
+      "unit": "dBm",
+      "locator": "MARKer",
+      "group": "标记",
+      "access": "r"
+    }
+  ],
+  "evidence": {
+    "manual": true,
+    "replay": false,
+    "hardware": false,
+    "firmware": null
+  }
+}

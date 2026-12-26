@@ -1,0 +1,58 @@
+{
+  "schema_version": "0.1-draft",
+  "id": "keysight.e5071c",
+  "category": "vna",
+  "vendor": "keysight",
+  "brand": "Keysight",
+  "name_zh": "是德科技",
+  "series": "ENA",
+  "model": "E5071C",
+  "operation_id": "vna.sparameter.read_existing",
+  "page": "#keysight-e5071c",
+  "address": "parameter",
+  "label": "按参数名",
+  "note": "指定通道与 S 参数，直接查询通道内已有的校正数据。",
+  "guard": "确认通道 1 已有有效的 S21 数据。若需要精确复现某条带数学运算的显示迹线，应另选操作。",
+  "example_queries": [
+    {
+      "role": "response",
+      "query": ":SENS1:DATA:CORR? S21",
+      "meaning": "直接指定 S21，读取通道 1 的复数数组。",
+      "source_id": "ref1"
+    },
+    {
+      "role": "axis",
+      "query": ":SENS1:FREQ:DATA?",
+      "meaning": "查询同一通道各测量点的频率。",
+      "source_id": "ref2"
+    }
+  ],
+  "caveat": "另一路径按编号直接访问迹线时，手册要求 A.9.60 及以上。该条件不应套用到这里的按参数查询。",
+  "manual": "E5071C 在线编程手册",
+  "sources": [
+    {
+      "id": "ref1",
+      "label": "S 参数与复数数据",
+      "url": "https://helpfiles.keysight.com/csg/e5071c/programming/command_reference/sense/scpi.sense%28ch%29.data.corrdata.htm"
+    },
+    {
+      "id": "ref2",
+      "label": "传输格式与频率轴",
+      "url": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/reading-writing_measurement_data/data_transfer_format.htm"
+    },
+    {
+      "id": "ref3",
+      "label": "固件与迹线寻址",
+      "url": "https://helpfiles.keysight.com/csg/e5071c/programming/remote_control/setting_up_analyzer/selecting_the_active_channel_trace.htm"
+    }
+  ],
+  "evidence": {
+    "scope": "query_examples",
+    "manual": true,
+    "replay": false,
+    "hardware": false,
+    "firmware": null,
+    "options": null
+  },
+  "executable": false
+}

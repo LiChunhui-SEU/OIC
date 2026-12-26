@@ -1,0 +1,53 @@
+{
+  "category": "spectrum",
+  "brand": "Ceyear",
+  "series": "4051 / 4052 / 4024",
+  "models": [
+    "4051A",
+    "4051B",
+    "4051C",
+    "4051D",
+    "4051E",
+    "4051G",
+    "4052E",
+    "4024D"
+  ],
+  "manual": {
+    "url": "https://www.ceyear.com/",
+    "edition": "中电科思仪 4051 / 4052 信号分析仪编程手册"
+  },
+  "note": "适用于中电科思仪 4051/4052 台式及 4024 手持频谱分析仪（SA 模式）。读取迹线前请核对 :FORM:DATA 与迹线编号。",
+  "operations": [
+    {"id": "idn", "title": "设备识别", "scpi": "*IDN?", "unit": "厂商/型号/序列号/固件", "locator": "通用命令", "group": "系统", "access": "r"},
+    {"id": "opc", "title": "操作完成同步", "scpi": "*OPC?", "unit": "1 完成", "locator": "通用命令", "group": "系统", "access": "r"},
+    {"id": "err", "title": "错误队列", "scpi": ":SYST:ERR?", "unit": "错误码与描述", "locator": "SYSTem", "group": "系统", "access": "r"},
+    {"id": "mode", "title": "应用模式", "scpi": ":INST:SEL", "unit": "SA / RTSA / BASIC", "locator": "INSTrument", "group": "系统", "access": "rw"},
+    {"id": "center", "title": "中心频率", "scpi": ":SENS:FREQ:CENT", "unit": "Hz", "locator": "FREQuency", "group": "频率", "access": "rw"},
+    {"id": "span", "title": "扫宽 Span", "scpi": ":SENS:FREQ:SPAN", "unit": "Hz", "locator": "FREQuency", "group": "频率", "access": "rw"},
+    {"id": "start", "title": "起始频率", "scpi": ":SENS:FREQ:STAR", "unit": "Hz", "locator": "FREQuency", "group": "频率", "access": "rw"},
+    {"id": "stop", "title": "终止频率", "scpi": ":SENS:FREQ:STOP", "unit": "Hz", "locator": "FREQuency", "group": "频率", "access": "rw"},
+    {"id": "rbw", "title": "分辨率带宽 RBW", "scpi": ":SENS:BAND:RES", "unit": "Hz", "locator": "BANDwidth", "group": "带宽", "access": "rw"},
+    {"id": "rbwAuto", "title": "自动 RBW", "scpi": ":SENS:BAND:RES:AUTO", "unit": "ON / OFF", "locator": "BANDwidth", "group": "带宽", "access": "rw"},
+    {"id": "vbw", "title": "视频带宽 VBW", "scpi": ":SENS:BAND:VID", "unit": "Hz", "locator": "BANDwidth", "group": "带宽", "access": "rw"},
+    {"id": "vbwAuto", "title": "自动 VBW", "scpi": ":SENS:BAND:VID:AUTO", "unit": "ON / OFF", "locator": "BANDwidth", "group": "带宽", "access": "rw"},
+    {"id": "ref", "title": "参考电平", "scpi": ":DISP:WIND:TRAC:Y:RLEV", "unit": "dBm", "locator": "DISPlay", "group": "幅度", "access": "rw"},
+    {"id": "att", "title": "输入衰减", "scpi": ":SENS:POW:RF:ATT", "unit": "dB", "locator": "POWer", "group": "幅度", "access": "rw"},
+    {"id": "attAuto", "title": "自动衰减", "scpi": ":SENS:POW:RF:ATT:AUTO", "unit": "ON / OFF", "locator": "POWer", "group": "幅度", "access": "rw"},
+    {"id": "preamp", "title": "前置放大器", "scpi": ":SENS:POW:RF:GAIN:STAT", "unit": "ON / OFF", "locator": "POWer", "group": "幅度", "access": "rw"},
+    {"id": "traceType", "title": "迹线 1 类型", "scpi": ":TRAC1:TYPE", "unit": "WRIT / AVER / MAXH / MINH", "locator": "TRACe", "group": "迹线", "access": "rw"},
+    {"id": "detector", "title": "迹线 1 检波器", "scpi": ":SENS:DET:TRAC1", "unit": "NORM / AVER / POS / NEG / SAMP", "locator": "DETector", "group": "迹线", "access": "rw"},
+    {"id": "dataForm", "title": "数据格式", "scpi": ":FORM:DATA", "unit": "ASC / REAL,32 / REAL,64", "locator": "FORMat", "group": "迹线", "access": "rw"},
+    {"id": "traceData", "title": "读取迹线 1 频谱数据", "scpi": ":TRAC:DATA? TRACE1", "unit": "幅度数组 × N", "locator": "TRACe:DATA", "group": "迹线", "access": "r", "array": true},
+    {"id": "points", "title": "扫描点数", "scpi": ":SENS:SWE:POIN", "unit": "点", "locator": "SWEep", "group": "扫描", "access": "rw"},
+    {"id": "time", "title": "扫描时间", "scpi": ":SENS:SWE:TIME", "unit": "s", "locator": "SWEep", "group": "扫描", "access": "rw"},
+    {"id": "cont", "title": "连续扫描开关", "scpi": ":INIT:CONT", "unit": "ON / OFF", "locator": "INITiate", "group": "触发", "access": "rw"},
+    {"id": "single", "title": "单次触发扫描", "scpi": ":INIT:IMM", "unit": "配合 *OPC? 等待", "locator": "INITiate", "group": "触发", "access": "w"},
+    {"id": "trigSource", "title": "触发源", "scpi": ":TRIG:SOUR", "unit": "IMM / VID / EXT1 / RFB", "locator": "TRIGger", "group": "触发", "access": "rw"},
+    {"id": "m1State", "title": "标记 1 开关", "scpi": ":CALC:MARK1:STAT", "unit": "ON / OFF", "locator": "CALCulate:MARKer", "group": "标记", "access": "rw"},
+    {"id": "m1Peak", "title": "标记 1 峰值搜索", "scpi": ":CALC:MARK1:MAX", "unit": "移至最高峰", "locator": "CALCulate:MARKer", "group": "标记", "access": "w"},
+    {"id": "m1Next", "title": "标记 1 次峰搜索", "scpi": ":CALC:MARK1:MAX:NEXT", "unit": "移至次高峰", "locator": "CALCulate:MARKer", "group": "标记", "access": "w"},
+    {"id": "m1X", "title": "标记 1 频率", "scpi": ":CALC:MARK1:X", "unit": "Hz", "locator": "CALCulate:MARKer", "group": "标记", "access": "rw"},
+    {"id": "m1Y", "title": "标记 1 幅度", "scpi": ":CALC:MARK1:Y?", "unit": "dBm", "locator": "CALCulate:MARKer", "group": "标记", "access": "r"}
+  ],
+  "evidence": {"manual": true, "replay": false, "hardware": false, "firmware": null}
+}

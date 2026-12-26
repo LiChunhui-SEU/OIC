@@ -1,0 +1,64 @@
+{
+  "schema_version": "0.1-draft",
+  "id": "rohde-schwarz.znb8",
+  "category": "vna",
+  "vendor": "rohde-schwarz",
+  "brand": "Rohde & Schwarz",
+  "name_zh": "罗德与施瓦茨",
+  "series": "ZNB",
+  "model": "ZNB8",
+  "operation_id": "vna.sparameter.read_existing",
+  "page": "#rohde-schwarz-znb8",
+  "address": "trace_name",
+  "label": "按迹线名",
+  "note": "从通道目录匹配 S21，再按返回的迹线名读取复数数据。",
+  "guard": "示例假设目录中 Trc2 唯一对应 S21。若通道里有两条 S21，应让用户指定名称，不能默认选第一条。",
+  "example_queries": [
+    {
+      "role": "resolve",
+      "query": ":CALC1:PAR:CAT?",
+      "meaning": "查询迹线名与测量参数的配对关系，筛出 S21。",
+      "source_id": "ref1"
+    },
+    {
+      "role": "response",
+      "query": ":CALC:DATA:TRAC? 'Trc2', SDAT",
+      "meaning": "以目录返回的实际名称替换 Trc2，查询未格式化的复数数据。",
+      "source_id": "ref2"
+    },
+    {
+      "role": "axis",
+      "query": ":CALC1:DATA:STIM?",
+      "meaning": "此命令读活动迹线的激励值。须确认同一频率轴，否则停止。",
+      "source_id": "ref2"
+    }
+  ],
+  "caveat": "按名称读取目标迹线不会保证活动迹线与它相同。若激励轴来自存储迹线，不能仅凭点数一致就拼接。",
+  "manual": "ZNB / ZNBT 用户手册 · 第 68 版",
+  "sources": [
+    {
+      "id": "ref1",
+      "label": "迹线目录 · p.1051",
+      "url": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html"
+    },
+    {
+      "id": "ref2",
+      "label": "复数与激励轴 · pp.932–933",
+      "url": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html"
+    },
+    {
+      "id": "ref3",
+      "label": "厂商手册入口",
+      "url": "https://www.rohde-schwarz.com/tw/manual/rs-znb-user-manual_78701-29151.html"
+    }
+  ],
+  "evidence": {
+    "scope": "query_examples",
+    "manual": true,
+    "replay": false,
+    "hardware": false,
+    "firmware": null,
+    "options": null
+  },
+  "executable": false
+}

@@ -1,0 +1,339 @@
+{
+  "category": "scope",
+  "brand": "Keysight",
+  "series": "InfiniiVision 3000T X",
+  "models": [
+    "DSOX3012T",
+    "MSOX3012T",
+    "DSOX3014T",
+    "MSOX3014T",
+    "DSOX3022T",
+    "MSOX3022T",
+    "DSOX3024T",
+    "MSOX3024T",
+    "DSOX3032T",
+    "MSOX3032T",
+    "DSOX3034T",
+    "MSOX3034T",
+    "DSOX3052T",
+    "MSOX3052T",
+    "DSOX3054T",
+    "MSOX3054T",
+    "DSOX3102T",
+    "MSOX3102T",
+    "DSOX3104T",
+    "MSOX3104T"
+  ],
+  "manual": {
+    "url": "https://www.keysight.com/gm/en/assets/9018-07265/programming-guides/9018-07265.pdf",
+    "edition": "9018-07265",
+    "modelsUrl": "https://helpfiles.keysight.com/Standalone_BenchVueSoftware_PW_HelpFiles/PWLabManagerApp/Content/General/Supported%20Instruments%20Interfaces.htm"
+  },
+  "note": "模拟通道 1。自动测量需开启对应通道并有有效采样，波形描述对应仪表当前波形源。",
+  "operations": [
+    {
+      "id": "scale",
+      "title": "水平时基",
+      "scpi": ":TIM:SCAL?",
+      "unit": "s/div",
+      "page": 1354,
+      "group": "时基",
+      "access": "r"
+    },
+    {
+      "id": "position",
+      "title": "水平位置",
+      "scpi": ":TIM:POS?",
+      "unit": "s",
+      "page": 1350,
+      "group": "时基",
+      "access": "r"
+    },
+    {
+      "id": "vdiv",
+      "title": "CH1 垂直刻度",
+      "scpi": ":CHAN1:SCAL?",
+      "unit": "单位/div",
+      "page": 374,
+      "group": "通道",
+      "access": "r"
+    },
+    {
+      "id": "offset",
+      "title": "CH1 偏置",
+      "scpi": ":CHAN1:OFFS?",
+      "unit": "通道单位",
+      "page": 356,
+      "group": "通道",
+      "access": "r"
+    },
+    {
+      "id": "display",
+      "title": "CH1 显示",
+      "scpi": ":CHAN1:DISP?",
+      "unit": "开关",
+      "page": 352,
+      "group": "通道",
+      "access": "r"
+    },
+    {
+      "id": "frequency",
+      "title": "CH1 频率",
+      "scpi": ":MEAS:FREQ? CHAN1",
+      "unit": "Hz",
+      "page": 657,
+      "group": "测量",
+      "access": "r"
+    },
+    {
+      "id": "period",
+      "title": "CH1 周期",
+      "scpi": ":MEAS:PER? CHAN1",
+      "unit": "s",
+      "page": 665,
+      "group": "测量",
+      "access": "r"
+    },
+    {
+      "id": "vpp",
+      "title": "CH1 峰峰值",
+      "scpi": ":MEAS:VPP? CHAN1",
+      "unit": "通道单位",
+      "page": 695,
+      "group": "测量",
+      "access": "r"
+    },
+    {
+      "id": "count",
+      "title": "波形点数",
+      "scpi": ":WAV:POIN?",
+      "unit": "点",
+      "page": 1476,
+      "group": "采集",
+      "access": "r"
+    },
+    {
+      "id": "preamble",
+      "title": "波形描述",
+      "scpi": ":WAV:PRE?",
+      "unit": "缩放参数",
+      "page": 1480,
+      "group": "采集",
+      "access": "r"
+    },
+    {
+      "id": "averages",
+      "title": "平均次数",
+      "scpi": ":ACQ:COUNT?",
+      "unit": "次",
+      "page": 308,
+      "group": "采集",
+      "access": "r"
+    },
+    {
+      "id": "idn",
+      "title": "设备识别",
+      "scpi": "*IDN?",
+      "unit": "厂商/型号/序列号/固件",
+      "locator": "Common",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "opc",
+      "title": "操作完成同步",
+      "scpi": "*OPC?",
+      "unit": "1 完成",
+      "locator": "Common",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "err",
+      "title": "错误队列",
+      "scpi": ":SYST:ERR?",
+      "unit": "错误码与描述",
+      "locator": "SYSTem",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "run",
+      "title": "开始连续采集",
+      "scpi": ":RUN",
+      "unit": "连续运行",
+      "locator": "ROOT",
+      "group": "采集",
+      "access": "w"
+    },
+    {
+      "id": "stop",
+      "title": "停止采集",
+      "scpi": ":STOP",
+      "unit": "冻结波形",
+      "locator": "ROOT",
+      "group": "采集",
+      "access": "w"
+    },
+    {
+      "id": "single",
+      "title": "单次触发采集",
+      "scpi": ":SING",
+      "unit": "单次采集",
+      "locator": "ROOT",
+      "group": "采集",
+      "access": "w"
+    },
+    {
+      "id": "digitize",
+      "title": "同步采集 CH1",
+      "scpi": ":DIG CHAN1",
+      "unit": "阻塞采集直至完成",
+      "locator": "ROOT",
+      "group": "采集",
+      "access": "w"
+    },
+    {
+      "id": "acqType",
+      "title": "采集类型",
+      "scpi": ":ACQ:TYPE",
+      "unit": "NORM / AVER / HRES / PEAK",
+      "locator": "ACQuire",
+      "group": "采集",
+      "access": "rw"
+    },
+    {
+      "id": "sampleRate",
+      "title": "采样率",
+      "scpi": ":ACQ:SRAT?",
+      "unit": "Sa/s",
+      "locator": "ACQuire",
+      "group": "采集",
+      "access": "r"
+    },
+    {
+      "id": "coupling",
+      "title": "CH1 耦合方式",
+      "scpi": ":CHAN1:COUP",
+      "unit": "AC / DC",
+      "locator": "CHANnel",
+      "group": "通道",
+      "access": "rw"
+    },
+    {
+      "id": "bwLimit",
+      "title": "CH1 带宽限制",
+      "scpi": ":CHAN1:BWL",
+      "unit": "ON / OFF",
+      "locator": "CHANnel",
+      "group": "通道",
+      "access": "rw"
+    },
+    {
+      "id": "probe",
+      "title": "CH1 探头衰减比",
+      "scpi": ":CHAN1:PROB",
+      "unit": "倍率",
+      "locator": "CHANnel",
+      "group": "通道",
+      "access": "rw"
+    },
+    {
+      "id": "trigMode",
+      "title": "触发模式",
+      "scpi": ":TRIG:MODE",
+      "unit": "EDGE / GLIT / PATT / TV",
+      "locator": "TRIGger",
+      "group": "触发",
+      "access": "rw"
+    },
+    {
+      "id": "trigSrc",
+      "title": "边沿触发源",
+      "scpi": ":TRIG:EDGE:SOUR",
+      "unit": "CHAN1 / CHAN2 / EXT",
+      "locator": "TRIGger",
+      "group": "触发",
+      "access": "rw"
+    },
+    {
+      "id": "trigSlope",
+      "title": "边沿触发斜率",
+      "scpi": ":TRIG:EDGE:SLOP",
+      "unit": "POS / NEG / EITH",
+      "locator": "TRIGger",
+      "group": "触发",
+      "access": "rw"
+    },
+    {
+      "id": "trigLevel",
+      "title": "边沿触发电平",
+      "scpi": ":TRIG:EDGE:LEV",
+      "unit": "V",
+      "locator": "TRIGger",
+      "group": "触发",
+      "access": "rw"
+    },
+    {
+      "id": "wavSource",
+      "title": "波形数据源",
+      "scpi": ":WAV:SOUR",
+      "unit": "CHAN1 / CHAN2 / MATH",
+      "locator": "WAVeform",
+      "group": "波形",
+      "access": "rw"
+    },
+    {
+      "id": "wavMode",
+      "title": "波形读取模式",
+      "scpi": ":WAV:POIN:MODE",
+      "unit": "NORM / MAX / RAW",
+      "locator": "WAVeform",
+      "group": "波形",
+      "access": "rw"
+    },
+    {
+      "id": "wavForm",
+      "title": "波形传输格式",
+      "scpi": ":WAV:FORM",
+      "unit": "BYTE / WORD / ASC",
+      "locator": "WAVeform",
+      "group": "波形",
+      "access": "rw"
+    },
+    {
+      "id": "wavData",
+      "title": "读取波形采样数据",
+      "scpi": ":WAV:DATA?",
+      "unit": "IEEE 二进制块 / ASC 数组",
+      "locator": "WAVeform",
+      "group": "波形",
+      "access": "r",
+      "array": true
+    },
+    {
+      "id": "vrms",
+      "title": "CH1 有效值测量",
+      "scpi": ":MEAS:VRMS? CHAN1",
+      "unit": "V",
+      "locator": "MEASure",
+      "group": "测量",
+      "access": "r"
+    },
+    {
+      "id": "rise",
+      "title": "CH1 上升时间",
+      "scpi": ":MEAS:RIS? CHAN1",
+      "unit": "s",
+      "locator": "MEASure",
+      "group": "测量",
+      "access": "r"
+    }
+  ],
+  "evidence": {
+    "manual": true,
+    "replay": false,
+    "hardware": false,
+    "firmware": null
+  }
+}

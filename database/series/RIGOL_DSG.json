@@ -1,0 +1,45 @@
+{
+  "category": "generator",
+  "brand": "RIGOL",
+  "series": "DSG800 / DSG3000B",
+  "models": [
+    "DSG815",
+    "DSG821",
+    "DSG836",
+    "DSG3065B",
+    "DSG3136B"
+  ],
+  "manual": {
+    "url": "https://www.rigol.com/products/rf-signal-generators/dsg3000b.html",
+    "edition": "RIGOL DSG800 / DSG3000B Programming Guide"
+  },
+  "note": "适用于普源 DSG800 与 DSG3000B 射频信号源。开启 :OUTP:STAT ON 前请确认输出功率与被测件安全。",
+  "operations": [
+    {"id": "idn", "title": "设备识别", "scpi": "*IDN?", "unit": "厂商/型号/序列号/固件", "locator": "Common", "group": "系统", "access": "r"},
+    {"id": "opc", "title": "操作完成同步", "scpi": "*OPC?", "unit": "1 完成", "locator": "Common", "group": "系统", "access": "r"},
+    {"id": "err", "title": "错误队列", "scpi": ":SYST:ERR?", "unit": "错误码与描述", "locator": "SYSTem", "group": "系统", "access": "r"},
+    {"id": "rst", "title": "系统复位", "scpi": "*RST", "unit": "恢复默认状态", "locator": "Common", "group": "系统", "access": "w"},
+    {"id": "cw", "title": "载波频率", "scpi": ":SOUR:FREQ", "unit": "Hz", "locator": "FREQuency", "group": "射频", "access": "rw"},
+    {"id": "freqOffs", "title": "频率偏移", "scpi": ":SOUR:FREQ:OFFS", "unit": "Hz", "locator": "FREQuency", "group": "射频", "access": "rw"},
+    {"id": "phase", "title": "载波相位", "scpi": ":SOUR:PHAS", "unit": "deg", "locator": "PHASe", "group": "射频", "access": "rw"},
+    {"id": "level", "title": "输出功率电平", "scpi": ":SOUR:POW:LEV", "unit": "dBm", "locator": "LEVel", "group": "功率", "access": "rw"},
+    {"id": "powOffs", "title": "功率偏置", "scpi": ":SOUR:POW:LEV:OFFS", "unit": "dB", "locator": "LEVel", "group": "功率", "access": "rw"},
+    {"id": "alc", "title": "自动电平控制 ALC", "scpi": ":SOUR:POW:ALC:STAT", "unit": "ON / OFF", "locator": "LEVel:ALC", "group": "功率", "access": "rw"},
+    {"id": "rf", "title": "射频输出开关", "scpi": ":OUTP:STAT", "unit": "ON / OFF", "locator": "OUTPut", "group": "输出", "access": "rw"},
+    {"id": "mod", "title": "总调制开关", "scpi": ":SOUR:MOD:STAT", "unit": "ON / OFF", "locator": "MODulation", "group": "调制", "access": "rw"},
+    {"id": "amState", "title": "AM 调幅开关", "scpi": ":SOUR:AM:STAT", "unit": "ON / OFF", "locator": "AM", "group": "调制", "access": "rw"},
+    {"id": "amDepth", "title": "AM 调制深度", "scpi": ":SOUR:AM:DEPT", "unit": "%", "locator": "AM", "group": "调制", "access": "rw"},
+    {"id": "fmState", "title": "FM 调频开关", "scpi": ":SOUR:FM:STAT", "unit": "ON / OFF", "locator": "FM", "group": "调制", "access": "rw"},
+    {"id": "fmDev", "title": "FM 频偏", "scpi": ":SOUR:FM:DEV", "unit": "Hz", "locator": "FM", "group": "调制", "access": "rw"},
+    {"id": "pmState", "title": "PM 调相开关", "scpi": ":SOUR:PM:STAT", "unit": "ON / OFF", "locator": "PM", "group": "调制", "access": "rw"},
+    {"id": "pulmState", "title": "脉冲调制开关", "scpi": ":SOUR:PULM:STAT", "unit": "ON / OFF", "locator": "PULM", "group": "脉冲", "access": "rw"},
+    {"id": "pulmPer", "title": "脉冲周期", "scpi": ":SOUR:PULM:PER", "unit": "s", "locator": "PULM", "group": "脉冲", "access": "rw"},
+    {"id": "pulmWid", "title": "脉冲宽度", "scpi": ":SOUR:PULM:WIDT", "unit": "s", "locator": "PULM", "group": "脉冲", "access": "rw"},
+    {"id": "sweStat", "title": "扫频功能开关", "scpi": ":SOUR:SWE:STAT", "unit": "ON / OFF", "locator": "SWEep", "group": "扫频", "access": "rw"},
+    {"id": "start", "title": "扫频起始频率", "scpi": ":SOUR:SWE:STEP:STAR:FREQ", "unit": "Hz", "locator": "SWEep", "group": "扫频", "access": "rw"},
+    {"id": "stop", "title": "扫频终止频率", "scpi": ":SOUR:SWE:STEP:STOP:FREQ", "unit": "Hz", "locator": "SWEep", "group": "扫频", "access": "rw"},
+    {"id": "swePoints", "title": "扫频点数", "scpi": ":SOUR:SWE:STEP:POIN", "unit": "点", "locator": "SWEep", "group": "扫频", "access": "rw"},
+    {"id": "rosc", "title": "10 MHz 参考钟源", "scpi": ":SYST:ROSC:SOUR", "unit": "INT / EXT", "locator": "SYSTem", "group": "参考", "access": "rw"}
+  ],
+  "evidence": {"manual": true, "replay": false, "hardware": false, "firmware": null}
+}

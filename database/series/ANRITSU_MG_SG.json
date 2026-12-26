@@ -1,0 +1,48 @@
+{
+  "category": "generator",
+  "brand": "Anritsu",
+  "series": "MG3690C / MG3710E / Rubidium",
+  "models": [
+    "MG3692C",
+    "MG3694C",
+    "MG3697C",
+    "MG3710E",
+    "MG3740A",
+    "MG36221A",
+    "MG36241A"
+  ],
+  "manual": {
+    "url": "https://www.anritsu.com/en-us/test-measurement/support/downloads/manuals",
+    "edition": "Anritsu 10370-10375 (MG3690C SCPI) / MG3710E"
+  },
+  "note": "适用于安立 MG3690C 微波合成源、Rubidium MG362x1A 及 MG3710E 矢量信号源（SCPI 模式）。开启 RF 输出前请核对功率上限。",
+  "operations": [
+    {"id": "idn", "title": "设备识别", "scpi": "*IDN?", "unit": "厂商/型号/序列号/固件", "locator": "10370-10375 · Common", "group": "系统", "access": "r"},
+    {"id": "opc", "title": "操作完成同步", "scpi": "*OPC?", "unit": "1 完成", "locator": "Common", "group": "系统", "access": "r"},
+    {"id": "err", "title": "错误队列", "scpi": ":SYST:ERR?", "unit": "错误码与描述", "locator": "SYSTem", "group": "系统", "access": "r"},
+    {"id": "rst", "title": "系统复位", "scpi": "*RST", "unit": "恢复默认状态", "locator": "Common", "group": "系统", "access": "w"},
+    {"id": "cw", "title": "载波频率 CW", "scpi": ":SOUR:FREQ:CW", "unit": "Hz", "locator": "FREQuency", "group": "射频", "access": "rw"},
+    {"id": "freqMode", "title": "频率模式", "scpi": ":SOUR:FREQ:MODE", "unit": "CW / FIX / SWE / LIST", "locator": "FREQuency", "group": "射频", "access": "rw"},
+    {"id": "phase", "title": "载波相位偏移", "scpi": ":SOUR:PHAS:ADJ", "unit": "rad / deg", "locator": "PHASe", "group": "射频", "access": "rw"},
+    {"id": "level", "title": "射频输出功率", "scpi": ":SOUR:POW:LEV:IMM:AMPL", "unit": "dBm", "locator": "POWer", "group": "功率", "access": "rw"},
+    {"id": "powMode", "title": "功率模式", "scpi": ":SOUR:POW:MODE", "unit": "FIX / SWE / LIST", "locator": "POWer", "group": "功率", "access": "rw"},
+    {"id": "alc", "title": "自动电平控制 ALC", "scpi": ":SOUR:POW:ALC:STAT", "unit": "ON / OFF", "locator": "POWer:ALC", "group": "功率", "access": "rw"},
+    {"id": "rf", "title": "射频输出开关", "scpi": ":OUTP:STAT", "unit": "ON / OFF", "locator": "OUTPut", "group": "输出", "access": "rw"},
+    {"id": "mod", "title": "总调制开关", "scpi": ":OUTP:MOD:STAT", "unit": "ON / OFF", "locator": "OUTPut:MODulation", "group": "调制", "access": "rw"},
+    {"id": "amState", "title": "AM 调幅开关", "scpi": ":SOUR:AM:STAT", "unit": "ON / OFF", "locator": "AM", "group": "调制", "access": "rw"},
+    {"id": "amDepth", "title": "AM 调制深度", "scpi": ":SOUR:AM:DEPT", "unit": "%", "locator": "AM", "group": "调制", "access": "rw"},
+    {"id": "fmState", "title": "FM 调频开关", "scpi": ":SOUR:FM:STAT", "unit": "ON / OFF", "locator": "FM", "group": "调制", "access": "rw"},
+    {"id": "fmDev", "title": "FM 频偏", "scpi": ":SOUR:FM:DEV", "unit": "Hz", "locator": "FM", "group": "调制", "access": "rw"},
+    {"id": "pmState", "title": "PM 调相开关", "scpi": ":SOUR:PM:STAT", "unit": "ON / OFF", "locator": "PM", "group": "调制", "access": "rw"},
+    {"id": "pulmState", "title": "脉冲调制开关", "scpi": ":SOUR:PULM:STAT", "unit": "ON / OFF", "locator": "PULM", "group": "脉冲", "access": "rw"},
+    {"id": "pulmPer", "title": "脉冲周期", "scpi": ":SOUR:PULM:INT:PER", "unit": "s", "locator": "PULM", "group": "脉冲", "access": "rw"},
+    {"id": "pulmWid", "title": "脉冲宽度", "scpi": ":SOUR:PULM:INT:PWID", "unit": "s", "locator": "PULM", "group": "脉冲", "access": "rw"},
+    {"id": "arbState", "title": "ARB 基带波形开关", "scpi": ":SOUR:RAD:ARB:STAT", "unit": "ON / OFF（MG3710E）", "locator": "RADio:ARB", "group": "调制", "access": "rw"},
+    {"id": "start", "title": "扫频起始频率", "scpi": ":SOUR:FREQ:STAR", "unit": "Hz", "locator": "FREQuency", "group": "扫频", "access": "rw"},
+    {"id": "stop", "title": "扫频终止频率", "scpi": ":SOUR:FREQ:STOP", "unit": "Hz", "locator": "FREQuency", "group": "扫频", "access": "rw"},
+    {"id": "swePoints", "title": "步进扫频点数", "scpi": ":SOUR:SWE:POIN", "unit": "点", "locator": "SWEep", "group": "扫频", "access": "rw"},
+    {"id": "dwell", "title": "驻留时间", "scpi": ":SOUR:SWE:DWEL", "unit": "s", "locator": "SWEep", "group": "扫频", "access": "rw"},
+    {"id": "rosc", "title": "参考时钟源", "scpi": ":SOUR:ROSC:SOUR", "unit": "INT / EXT", "locator": "ROSCillator", "group": "参考", "access": "rw"}
+  ],
+  "evidence": {"manual": true, "replay": false, "hardware": false, "firmware": null}
+}

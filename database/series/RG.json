@@ -1,0 +1,287 @@
+{
+  "category": "scope",
+  "brand": "RIGOL",
+  "series": "DS1000Z",
+  "models": [
+    "DS1054Z",
+    "DS1074Z Plus",
+    "DS1104Z Plus",
+    "DS1074Z-S Plus",
+    "DS1104Z-S Plus"
+  ],
+  "manual": {
+    "url": "https://cdn-aorpci9.actonsoftware.com/acton/cdna/1579/f-0386/1/7/MSO1000Z_DS1000Z_Programming%20Guide_EN.pdf",
+    "edition": "DS1000Z · 2019-05"
+  },
+  "note": "模拟通道 1。触发状态是查询时的快照，波形描述对应当前波形源。",
+  "operations": [
+    {
+      "id": "scale",
+      "title": "水平时基",
+      "scpi": ":TIM:MAIN:SCAL?",
+      "unit": "s/div",
+      "page": 178,
+      "group": "时基",
+      "access": "r"
+    },
+    {
+      "id": "position",
+      "title": "水平位置",
+      "scpi": ":TIM:MAIN:OFFS?",
+      "unit": "s",
+      "page": 177,
+      "group": "时基",
+      "access": "r"
+    },
+    {
+      "id": "vdiv",
+      "title": "CH1 垂直刻度",
+      "scpi": ":CHAN1:SCAL?",
+      "unit": "单位/div",
+      "page": 30,
+      "group": "通道",
+      "access": "r"
+    },
+    {
+      "id": "offset",
+      "title": "CH1 偏置",
+      "scpi": ":CHAN1:OFFS?",
+      "unit": "通道单位",
+      "page": 27,
+      "group": "通道",
+      "access": "r"
+    },
+    {
+      "id": "display",
+      "title": "CH1 显示",
+      "scpi": ":CHAN1:DISP?",
+      "unit": "开关",
+      "page": 26,
+      "group": "通道",
+      "access": "r"
+    },
+    {
+      "id": "sample",
+      "title": "采样率",
+      "scpi": ":ACQ:SRAT?",
+      "unit": "Sa/s",
+      "page": 23,
+      "group": "采集",
+      "access": "r"
+    },
+    {
+      "id": "acquire",
+      "title": "采集模式",
+      "scpi": ":ACQ:TYPE?",
+      "unit": "模式",
+      "page": 22,
+      "group": "采集",
+      "access": "r"
+    },
+    {
+      "id": "trigger",
+      "title": "触发状态",
+      "scpi": ":TRIG:STAT?",
+      "unit": "状态",
+      "page": 180,
+      "group": "触发",
+      "access": "r"
+    },
+    {
+      "id": "format",
+      "title": "波形格式",
+      "scpi": ":WAV:FORM?",
+      "unit": "格式",
+      "page": 239,
+      "group": "采集",
+      "access": "r"
+    },
+    {
+      "id": "preamble",
+      "title": "波形描述",
+      "scpi": ":WAV:PRE?",
+      "unit": "缩放参数",
+      "page": 246,
+      "group": "采集",
+      "access": "r"
+    },
+    {
+      "id": "idn",
+      "title": "设备识别",
+      "scpi": "*IDN?",
+      "unit": "厂商/型号/序列号/固件",
+      "locator": "Common",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "opc",
+      "title": "操作完成同步",
+      "scpi": "*OPC?",
+      "unit": "1 完成",
+      "locator": "Common",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "err",
+      "title": "错误队列",
+      "scpi": ":SYST:ERR?",
+      "unit": "错误码与描述",
+      "locator": "SYSTem",
+      "group": "系统",
+      "access": "r"
+    },
+    {
+      "id": "run",
+      "title": "开始采集",
+      "scpi": ":RUN",
+      "unit": "运行",
+      "locator": "ROOT",
+      "group": "采集",
+      "access": "w"
+    },
+    {
+      "id": "stop",
+      "title": "停止采集",
+      "scpi": ":STOP",
+      "unit": "停止",
+      "locator": "ROOT",
+      "group": "采集",
+      "access": "w"
+    },
+    {
+      "id": "single",
+      "title": "单次触发",
+      "scpi": ":SING",
+      "unit": "单次采集",
+      "locator": "ROOT",
+      "group": "采集",
+      "access": "w"
+    },
+    {
+      "id": "memDepth",
+      "title": "存储深度",
+      "scpi": ":ACQ:MDEP",
+      "unit": "AUTO / 点数",
+      "locator": "ACQuire",
+      "group": "采集",
+      "access": "rw"
+    },
+    {
+      "id": "coupling",
+      "title": "CH1 耦合方式",
+      "scpi": ":CHAN1:COUP",
+      "unit": "AC / DC / GND",
+      "locator": "CHANnel",
+      "group": "通道",
+      "access": "rw"
+    },
+    {
+      "id": "bwLimit",
+      "title": "CH1 带宽限制",
+      "scpi": ":CHAN1:BWL",
+      "unit": "20M / OFF",
+      "locator": "CHANnel",
+      "group": "通道",
+      "access": "rw"
+    },
+    {
+      "id": "probe",
+      "title": "CH1 探头衰减比",
+      "scpi": ":CHAN1:PROB",
+      "unit": "倍率",
+      "locator": "CHANnel",
+      "group": "通道",
+      "access": "rw"
+    },
+    {
+      "id": "trigSrc",
+      "title": "边沿触发源",
+      "scpi": ":TRIG:EDG:SOUR",
+      "unit": "CHAN1 / CHAN2 / EXT",
+      "locator": "TRIGger",
+      "group": "触发",
+      "access": "rw"
+    },
+    {
+      "id": "trigSlope",
+      "title": "边沿触发斜率",
+      "scpi": ":TRIG:EDG:SLOP",
+      "unit": "POS / NEG / RFAL",
+      "locator": "TRIGger",
+      "group": "触发",
+      "access": "rw"
+    },
+    {
+      "id": "trigLevel",
+      "title": "边沿触发电平",
+      "scpi": ":TRIG:EDG:LEV",
+      "unit": "V",
+      "locator": "TRIGger",
+      "group": "触发",
+      "access": "rw"
+    },
+    {
+      "id": "wavSource",
+      "title": "波形数据源",
+      "scpi": ":WAV:SOUR",
+      "unit": "CHAN1 / CHAN2 / MATH",
+      "locator": "WAVeform",
+      "group": "波形",
+      "access": "rw"
+    },
+    {
+      "id": "wavMode",
+      "title": "波形读取模式",
+      "scpi": ":WAV:MODE",
+      "unit": "NORM / MAX / RAW",
+      "locator": "WAVeform",
+      "group": "波形",
+      "access": "rw"
+    },
+    {
+      "id": "wavData",
+      "title": "读取波形数据",
+      "scpi": ":WAV:DATA?",
+      "unit": "波形数组",
+      "locator": "WAVeform",
+      "group": "波形",
+      "access": "r",
+      "array": true
+    },
+    {
+      "id": "frequency",
+      "title": "CH1 频率测量",
+      "scpi": ":MEAS:ITEM? FREQ,CHAN1",
+      "unit": "Hz",
+      "locator": "MEASure",
+      "group": "测量",
+      "access": "r"
+    },
+    {
+      "id": "vpp",
+      "title": "CH1 峰峰值测量",
+      "scpi": ":MEAS:ITEM? VPP,CHAN1",
+      "unit": "V",
+      "locator": "MEASure",
+      "group": "测量",
+      "access": "r"
+    },
+    {
+      "id": "vrms",
+      "title": "CH1 有效值测量",
+      "scpi": ":MEAS:ITEM? VRMS,CHAN1",
+      "unit": "V",
+      "locator": "MEASure",
+      "group": "测量",
+      "access": "r"
+    }
+  ],
+  "evidence": {
+    "manual": true,
+    "replay": false,
+    "hardware": false,
+    "firmware": null
+  }
+}

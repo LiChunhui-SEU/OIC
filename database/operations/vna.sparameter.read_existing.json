@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1-draft",
+  "id": "vna.sparameter.read_existing",
+  "name": "读取已有 S 参数复数曲线",
+  "category": "vna",
+  "intent": "read_existing",
+  "trigger_new_sweep": false,
+  "inputs": {
+    "channel": "positive_integer",
+    "parameter": "single_ended_s_parameter",
+    "trace_ref": "optional_disambiguator"
+  },
+  "requires": [
+    "completed_stable_sweep",
+    "frequency_sweep",
+    "matching_data_source",
+    "known_transfer_encoding"
+  ],
+  "outputs": {
+    "frequency_hz": "float64[N]",
+    "s": "complex128[N]",
+    "correction": "on | off | unknown",
+    "data_plane": "vendor_defined",
+    "source_ref": "string",
+    "firmware": "string | unknown",
+    "dataset_revision": "string"
+  },
+  "errors": [
+    "unknown_compatibility",
+    "target_missing",
+    "target_ambiguous",
+    "axis_unconfirmed",
+    "invalid_response"
+  ],
+  "example": {
+    "channel": 1,
+    "parameter": "S21"
+  },
+  "executable": false
+}
